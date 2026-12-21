@@ -54,7 +54,7 @@ if not options.index_only:
     name='zfour-motion-complete' if options.all else 'zfour-motion'
     files=['index.html','exercises.json','preview.mp4','README.md','requirements.txt',
            'Makefile','requested.tsv','gallery.html','studio.cpp','ATTRIBUTION.md',
-           'data/movekit.json','data/crosswalk.json','.gitignore']
+           'data/movekit.json','data/crosswalk.json','.gitignore','LICENSE','REVIEW.md']
     files.extend(sorted(str(x) for x in Path('.').glob('*.py')))
     if options.all:
         files+=['all-exercises.json','all.html']
