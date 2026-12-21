@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zfour Motion • Exercícios</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:32px 5% 80px;max-width:1550px;background:#ffffff;color:#181b1e;font:16px/1.4 system-ui}
+header,nav,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:1px solid #dededc;padding-bottom:20px;font-size:14px;letter-spacing:2px}strong{font-weight:900;font-style:italic}b{color:#ce482c}h1{font-size:clamp(32px,4vw,58px);letter-spacing:-.05em;margin:35px 0 22px}
+nav{margin-bottom:24px;justify-content:start}input,button,select{background:#f9f8f5;border:1px solid #d4d3d0;color:#212120;padding:10px 16px;border-radius:28px;font:inherit;font-size:14px}input{margin-left:auto;min-width:220px}button,select,video{cursor:pointer}
+button[aria-pressed=true],button:hover{background:#ce482c;color:#ffffff}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,275px),1fr));gap:18px}article{background:#f9f8f5;border-radius:18px;overflow:hidden}video{width:100%;aspect-ratio:1;display:block;background:#f9f8f5}section{padding:17px}h2{font-size:18px;letter-spacing:-.025em;margin:0 0 5px}small{color:#595f60}section .bar{margin-top:16px}section button,select{padding:6px 12px}
+@media(max-width:700px){input{width:100%}nav{gap:6px}button{padding:8px 12px}}
+</style>
+<header><strong>ZFOUR <b>/</b> MOTION</strong><small id="count"></small></header>
+<h1>Biblioteca de exercícios</h1>
+<nav><button data-g="">Todos</button><button data-g="bodyweight">Peso corporal</button><button data-g="weighted">Com peso</button><button data-g="hyrox">Hyrox</button><input type="search" placeholder="Buscar exercício" aria-label="Buscar exercício"></nav>
+<main></main>
+<script>
+const items=/*CATALOG*/[],main=document.querySelector('main'),input=document.querySelector('input')
+let group=''
+const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+function update(){
+  document.querySelectorAll('[data-g]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===group))
+  main.querySelectorAll('video').forEach(v=>v.pause())
+  main.replaceChildren()
+  const matches=items.filter(x=>(!group||group===x.group)&&normalize([x.id,...Object.values(x.name)].join(' ')).includes(normalize(input.value)))
+  document.querySelector('#count').textContent=matches.length+' / '+items.length
+  if(!matches.length)main.textContent='Nenhum exercício encontrado.'
+  for(const x of matches){
+    let card=document.createElement('article')
+    card.innerHTML='<video muted loop playsinline preload="none"></video><section><h2></h2><small></small><div class="bar"><button>Reproduzir</button><select aria-label="Velocidade"><option value=".5">0,5×</option><option value=".75">0,75×</option><option value="1" selected>1×</option></select></div></section>'
+    let video=card.querySelector('video'),toggle=card.querySelector('button'),speed=card.querySelector('select')
+    video.poster=x.poster;video.src=x.video;video.setAttribute('aria-label',x.name['pt-BR'])
+    card.querySelector('h2').textContent=x.name['pt-BR']
+    card.querySelector('small').textContent=x.name.en+' · '+x.duration+' s'+(x.mode==='hold'?' · Isometria':'')
+    video.onplay=()=>{main.querySelectorAll('video').forEach(v=>{if(v!==video)v.pause()});toggle.textContent='Pausar';video.playbackRate=+speed.value}
+    video.onpause=()=>toggle.textContent='Reproduzir'
+    speed.onchange=()=>video.playbackRate=+speed.value
+    toggle.onclick=()=>video.paused?video.play():video.pause()
+    video.onclick=toggle.onclick;main.append(card)
+  }
+}
+document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{group=b.dataset.g;update()})
+input.oninput=update
+update()
+</script></html>

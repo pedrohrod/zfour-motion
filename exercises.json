@@ -1,0 +1,366 @@
+[
+  {
+    "id": "squat",
+    "name": {
+      "pt-BR": "Agachamento",
+      "en": "Bodyweight squat"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/squat.mp4",
+    "poster": "posters/squat.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "lunge",
+    "name": {
+      "pt-BR": "Afundo",
+      "en": "Forward lunge"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/lunge.mp4",
+    "poster": "posters/lunge.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "split_squat",
+    "name": {
+      "pt-BR": "Agachamento dividido",
+      "en": "Split squat"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/split_squat.mp4",
+    "poster": "posters/split_squat.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "step_up",
+    "name": {
+      "pt-BR": "Subida no banco",
+      "en": "Step-up"
+    },
+    "equipment": "bench",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/step_up.mp4",
+    "poster": "posters/step_up.jpg",
+    "posterPhase": 0.245
+  },
+  {
+    "id": "glute_bridge",
+    "name": {
+      "pt-BR": "Ponte de glúteo",
+      "en": "Glute bridge"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/glute_bridge.mp4",
+    "poster": "posters/glute_bridge.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "single_leg_bridge",
+    "name": {
+      "pt-BR": "Ponte unilateral",
+      "en": "Single-leg bridge"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/single_leg_bridge.mp4",
+    "poster": "posters/single_leg_bridge.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "calf_raise",
+    "name": {
+      "pt-BR": "Elevação de panturrilha",
+      "en": "Calf raise"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/calf_raise.mp4",
+    "poster": "posters/calf_raise.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "push_up",
+    "name": {
+      "pt-BR": "Flexão",
+      "en": "Push-up"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/push_up.mp4",
+    "poster": "posters/push_up.jpg",
+    "posterPhase": 0.26
+  },
+  {
+    "id": "incline_push_up",
+    "name": {
+      "pt-BR": "Flexão inclinada",
+      "en": "Incline push-up"
+    },
+    "equipment": "bench",
+    "group": "bodyweight",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/incline_push_up.mp4",
+    "poster": "posters/incline_push_up.jpg",
+    "posterPhase": 0.21
+  },
+  {
+    "id": "plank",
+    "name": {
+      "pt-BR": "Prancha",
+      "en": "Plank"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "hold",
+    "duration": 3,
+    "video": "videos/plank.mp4",
+    "poster": "posters/plank.jpg",
+    "posterPhase": 0
+  },
+  {
+    "id": "side_plank",
+    "name": {
+      "pt-BR": "Prancha lateral",
+      "en": "Side plank"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "hold",
+    "duration": 3,
+    "video": "videos/side_plank.mp4",
+    "poster": "posters/side_plank.jpg",
+    "posterPhase": 0
+  },
+  {
+    "id": "hollow_hold",
+    "name": {
+      "pt-BR": "Prancha invertida curta (hollow)",
+      "en": "Hollow hold"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "hold",
+    "duration": 3,
+    "video": "videos/hollow_hold.mp4",
+    "poster": "posters/hollow_hold.jpg",
+    "posterPhase": 0
+  },
+  {
+    "id": "bird_dog",
+    "name": {
+      "pt-BR": "Bird-dog",
+      "en": "Bird dog"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/bird_dog.mp4",
+    "poster": "posters/bird_dog.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "dead_bug",
+    "name": {
+      "pt-BR": "Dead bug",
+      "en": "Dead bug"
+    },
+    "equipment": "none",
+    "group": "bodyweight",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/dead_bug.mp4",
+    "poster": "posters/dead_bug.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "bent_over_row",
+    "name": {
+      "pt-BR": "Remada curvada",
+      "en": "Bent-over row"
+    },
+    "equipment": "dumbbells",
+    "group": "weighted",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/bent_over_row.mp4",
+    "poster": "posters/bent_over_row.jpg",
+    "posterPhase": 0.39
+  },
+  {
+    "id": "romanian_deadlift",
+    "name": {
+      "pt-BR": "Levantamento terra romeno",
+      "en": "Romanian deadlift"
+    },
+    "equipment": "dumbbells",
+    "group": "weighted",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/romanian_deadlift.mp4",
+    "poster": "posters/romanian_deadlift.jpg",
+    "posterPhase": 0.44
+  },
+  {
+    "id": "shoulder_press",
+    "name": {
+      "pt-BR": "Desenvolvimento de ombros",
+      "en": "Shoulder press"
+    },
+    "equipment": "dumbbells",
+    "group": "weighted",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/shoulder_press.mp4",
+    "poster": "posters/shoulder_press.jpg",
+    "posterPhase": 0.32
+  },
+  {
+    "id": "ski_erg",
+    "name": {
+      "pt-BR": "SkiErg",
+      "en": "SkiErg"
+    },
+    "equipment": "ski_erg",
+    "group": "hyrox",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/ski_erg.mp4",
+    "poster": "posters/ski_erg.jpg",
+    "posterPhase": 0.16
+  },
+  {
+    "id": "sled_push",
+    "name": {
+      "pt-BR": "Empurrar o trenó",
+      "en": "Sled push"
+    },
+    "equipment": "sled",
+    "group": "hyrox",
+    "mode": "alternating",
+    "duration": 2,
+    "video": "videos/sled_push.mp4",
+    "poster": "posters/sled_push.jpg",
+    "posterPhase": 0.01
+  },
+  {
+    "id": "sled_pull",
+    "name": {
+      "pt-BR": "Puxar o trenó",
+      "en": "Sled pull"
+    },
+    "equipment": "sled_rope",
+    "group": "hyrox",
+    "mode": "alternating",
+    "duration": 3,
+    "video": "videos/sled_pull.mp4",
+    "poster": "posters/sled_pull.jpg",
+    "posterPhase": 0.025
+  },
+  {
+    "id": "burpee_broad_jump",
+    "name": {
+      "pt-BR": "Burpee com salto à frente",
+      "en": "Burpee broad jump"
+    },
+    "equipment": "none",
+    "group": "hyrox",
+    "mode": "rep",
+    "duration": 6,
+    "video": "videos/burpee_broad_jump.mp4",
+    "poster": "posters/burpee_broad_jump.jpg",
+    "posterPhase": 0.377
+  },
+  {
+    "id": "rowing",
+    "name": {
+      "pt-BR": "Remo",
+      "en": "Rowing"
+    },
+    "equipment": "rower",
+    "group": "hyrox",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/rowing.mp4",
+    "poster": "posters/rowing.jpg",
+    "posterPhase": 0.26
+  },
+  {
+    "id": "farmers_carry",
+    "name": {
+      "pt-BR": "Caminhada do fazendeiro",
+      "en": "Farmer’s carry"
+    },
+    "equipment": "kettlebells",
+    "group": "hyrox",
+    "mode": "alternating",
+    "duration": 2,
+    "video": "videos/farmers_carry.mp4",
+    "poster": "posters/farmers_carry.jpg",
+    "posterPhase": 0.01
+  },
+  {
+    "id": "sandbag_lunge",
+    "name": {
+      "pt-BR": "Afundo com saco de areia",
+      "en": "Sandbag lunge"
+    },
+    "equipment": "sandbag",
+    "group": "hyrox",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/sandbag_lunge.mp4",
+    "poster": "posters/sandbag_lunge.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "wall_ball",
+    "name": {
+      "pt-BR": "Wall balls",
+      "en": "Wall balls"
+    },
+    "equipment": "wall_ball_target",
+    "group": "hyrox",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wall_ball.mp4",
+    "poster": "posters/wall_ball.jpg",
+    "posterPhase": 0.574
+  },
+  {
+    "id": "run_km",
+    "name": {
+      "pt-BR": "Corrida de 1 km",
+      "en": "1 km run"
+    },
+    "equipment": "none",
+    "group": "hyrox",
+    "mode": "alternating",
+    "duration": 1.5,
+    "video": "videos/run_km.mp4",
+    "poster": "posters/run_km.jpg",
+    "posterPhase": 0.32
+  }
+]
