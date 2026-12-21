@@ -77,15 +77,15 @@ def calf(t):
 def bridge(t,single=False):
     view(-.044,.331 if not single else .476,2.12,.452,.297)
     lib.pad(-.046,1.816)
-    a=.036+.371*wave(t)
+    a=.036+.389*wave(t)
     u=V(-cos(a),-sin(a))
-    m=Athlete(V(-.487,.115)-.538*u,u,Y)
+    m=Athlete(V(-.487,.108)-.538*u,u,Y)
     m.gaze=-X
     m.palms=True
     for s in sides:
         if single and s==1:
             m.leg(s,m.H(s)-u*.868,m.H(s)-u*.437,X*.18+Y*.984)
-        else:m.leg(s,flat(.426,s),ik(m.H(s),flat(.426,s),Y),X)
+        else:m.leg(s,flat(.426,s,.081),ik(m.H(s),flat(.426,s,.081),Y),X)
         m.arm(s,m.S(s)+V(.632,-.077,.086*s),bend=-Y)
     return m
 
@@ -152,6 +152,7 @@ def weights(t,kind):
     q=wave(t)
     b=[1,q,0][kind]
     m=Athlete(V(-.012-.225*b,.936-.094*b),tilt(.035+b*.999))
+    if kind<2:m.gaze=tilt(.5*(.035+b*.999))
     for s in sides:
         m.leg(s,flat(0,s),d=X)
         if kind==2:

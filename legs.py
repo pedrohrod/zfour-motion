@@ -232,3 +232,27 @@ def create(n,t):
     if n==2618:return band_walk(t)
     if n==2494:return tke(t)
     raise ValueError(n)
+
+def deadlift(q):
+    """Conventional deadlift as a hip hinge. q=0 standing, q=1 bar on the floor."""
+    view(.016,.948,2.36,.394)
+    m=sag(.035+.085*q,.068+1.24*q,.025+1.17*q,.14)
+    m.gaze=tilt(.3*q)
+    p=V(.115+.075*sin(pi*q),max(.202,m.neck[1]-.6))
+    for s in sides:m.arm(s,p+Z*s*.268,bend=-X)
+    bar(p,.202)
+    return m
+
+def kb_swing(q):
+    """Kettlebell swing. q=0 hinge with the bell between the thighs, q=1 upright, bell at chest height."""
+    view(.085,.933,2.235,.638)
+    r=1-q
+    m=sag(.035+.085*r,.068+1.24*r,.025+1.17*r,.14)
+    m.gaze=tilt(.3*r)
+    p=m.neck+.607*tilt(3.99-2.26*q)
+    for s in sides:m.arm(s,p+Z*.061*s,bend=-Y)
+    d=unit(p-m.neck)
+    oval(p+d*.184,.105,RUBBER)
+    rod(p-Z*.073,p+Z*.073,.018,STEEL)
+    for s in sides:rod(p+Z*.068*s,p+Z*.068*s+d*.13,.015,STEEL)
+    return m
