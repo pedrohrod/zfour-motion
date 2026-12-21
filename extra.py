@@ -45,6 +45,9 @@ def pullup_hip(q,wide=False):
     for s in sides:m.leg(s,flat(0,s,w=w),k+Z*s*(w+.101)*.5,X)
     return m
 def hinge(q,n):
+    if n==184:
+        from legs import deadlift
+        return deadlift(q)
     wide=n in (1088,1612)
     view(.016,.948,2.36,.91 if wide else .394)
     m=pullup_hip(q,wide)
@@ -319,6 +322,7 @@ def row(q,n):
         seat(-.28,.611,.275)
     else:
         m=Athlete(V(-.241,.817),tilt(1.122))
+        if n==1639:m.gaze=tilt(.6)
         if n!=1639:
             a=V(.492,.497,-.183)
             box(a,.502,.092,.296,RUBBER)
@@ -361,7 +365,7 @@ def press(q,n):
         for s in sides:
             a=flat(.47,s,w=.221)
             m.leg(s,a,ik(m.H(s),a,Y),X)
-        p=m.neck+V(.136-.124*q,.211+.414*q if h else .286+.337*q)
+        p=m.neck+(V(.215-.185*q,.2+.425*q) if n==73 else V(.136-.124*q,.211+.414*q if h else .286+.337*q))
     for s in sides:
         g=p+Z*s*(.302 if n!=1084 else .388-.167*q)
         m.arm(s,g,bend=Z*s*(.538 if overhead else .986)+(-Y if overhead else X*.652-Y*.213))
@@ -369,6 +373,9 @@ def press(q,n):
     if n!=1084:bar(p)
     return m
 def swing(q):
+    from legs import kb_swing
+    return kb_swing(q)
+def _old_swing(q):
     view(.085,.933,2.235,.638)
     m=pullup_hip((1-q)*.89)
     p=m.neck+.607*tilt(3.99-2.5*q)
@@ -431,13 +438,17 @@ def create(n,t):
         m.leg(1,V(.133,.069,-.132),V(.226,.081,.27),-Z*.83+X*.51)
         for s in sides:m.arm(s,V(.412+.263*q,.047,.332*s),bend=-X)
         return m
+    from legs import SPECS,create as legs_create
+    if n in SPECS:return legs_create(n,t)
     raise ValueError(n)
 def register(moves,specs):
     for i,line in enumerate(open('requested.tsv')):
         num,en,gear=line.strip().split('\t')
         key='wger_'+num
         n=int(num)
-        group=next(g for end,g in [(10,'hip'),(20,'calf'),(34,'core'),(43,'upper'),(45,'full'),(61,'mobility')] if i<end)
+        group=next(g for end,g in [(10,'hip'),(20,'calf'),(34,'core'),(43,'upper'),(45,'full'),(61,'mobility'),(79,'legs')] if i<end)
         alt=n in (957,1091,1325)
         specs[key]=(en,gear,group,'alternating' if alt else 'rep',6 if alt or n==1556 else 3,.25 if alt else .5)
+        from legs import SPECS
+        if n in SPECS:specs[key]=(en,gear,group)+SPECS[n]
         moves[key]=lambda t,n=n:create(n,t)

@@ -1,6 +1,6 @@
 from geometry import *
 STEEL=0x798696
-RUBBER=0x343a44
+RUBBER=0x4b5462 if THEME=='dark' else 0x343a44
 ACCENT=0xb55936
 def bell(p,axis=X):
     rod(p-axis*.123,p+axis*.123,.017,STEEL)

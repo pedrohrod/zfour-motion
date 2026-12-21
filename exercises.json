@@ -1260,5 +1260,239 @@
     "video": "videos/wger_1859.mp4",
     "poster": "posters/wger_1859.jpg",
     "posterPhase": 0.5
+  },
+  {
+    "id": "wger_1801",
+    "name": {
+      "en": "Barbell back squat"
+    },
+    "equipment": "barbell",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_1801.mp4",
+    "poster": "posters/wger_1801.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_257",
+    "name": {
+      "en": "Barbell front squat"
+    },
+    "equipment": "barbell",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_257.mp4",
+    "poster": "posters/wger_257.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_203",
+    "name": {
+      "en": "Dumbbell goblet squat"
+    },
+    "equipment": "dumbbell",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/wger_203.mp4",
+    "poster": "posters/wger_203.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_1640",
+    "name": {
+      "en": "Dumbbell front squat"
+    },
+    "equipment": "dumbbells",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/wger_1640.mp4",
+    "poster": "posters/wger_1640.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_1653",
+    "name": {
+      "en": "Dumbbell lateral squat"
+    },
+    "equipment": "dumbbell",
+    "group": "legs",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/wger_1653.mp4",
+    "poster": "posters/wger_1653.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "wger_1733",
+    "name": {
+      "en": "Isometric squat hold"
+    },
+    "equipment": "none",
+    "group": "legs",
+    "mode": "hold",
+    "duration": 3,
+    "video": "videos/wger_1733.mp4",
+    "poster": "posters/wger_1733.jpg",
+    "posterPhase": 0
+  },
+  {
+    "id": "wger_2620",
+    "name": {
+      "en": "Hip-dominant squat"
+    },
+    "equipment": "none",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/wger_2620.mp4",
+    "poster": "posters/wger_2620.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_206",
+    "name": {
+      "en": "Dumbbell walking lunge"
+    },
+    "equipment": "dumbbells",
+    "group": "legs",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/wger_206.mp4",
+    "poster": "posters/wger_206.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "wger_1651",
+    "name": {
+      "en": "Dumbbell reverse lunge"
+    },
+    "equipment": "dumbbells",
+    "group": "legs",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/wger_1651.mp4",
+    "poster": "posters/wger_1651.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "wger_1830",
+    "name": {
+      "en": "Barbell reverse lunge"
+    },
+    "equipment": "barbell",
+    "group": "legs",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/wger_1830.mp4",
+    "poster": "posters/wger_1830.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "wger_1604",
+    "name": {
+      "en": "Sliding lateral lunge"
+    },
+    "equipment": "barbell",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_1604.mp4",
+    "poster": "posters/wger_1604.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_1734",
+    "name": {
+      "en": "Kettlebell lunge"
+    },
+    "equipment": "kettlebell",
+    "group": "legs",
+    "mode": "alternating",
+    "duration": 6,
+    "video": "videos/wger_1734.mp4",
+    "poster": "posters/wger_1734.jpg",
+    "posterPhase": 0.25
+  },
+  {
+    "id": "wger_456",
+    "name": {
+      "en": "Pistol squat"
+    },
+    "equipment": "none",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_456.mp4",
+    "poster": "posters/wger_456.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_1736",
+    "name": {
+      "en": "Single-leg dumbbell deadlift"
+    },
+    "equipment": "dumbbell",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_1736.mp4",
+    "poster": "posters/wger_1736.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_1641",
+    "name": {
+      "en": "Single-leg kettlebell deadlift"
+    },
+    "equipment": "kettlebell",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_1641.mp4",
+    "poster": "posters/wger_1641.jpg",
+    "posterPhase": 0.5
+  },
+  {
+    "id": "wger_2619",
+    "name": {
+      "en": "Single-leg soft landing hold"
+    },
+    "equipment": "none",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 4,
+    "video": "videos/wger_2619.mp4",
+    "poster": "posters/wger_2619.jpg",
+    "posterPhase": 0.45
+  },
+  {
+    "id": "wger_2618",
+    "name": {
+      "en": "Lateral band walk"
+    },
+    "equipment": "band",
+    "group": "legs",
+    "mode": "alternating",
+    "duration": 4,
+    "video": "videos/wger_2618.mp4",
+    "poster": "posters/wger_2618.jpg",
+    "posterPhase": 0.12
+  },
+  {
+    "id": "wger_2494",
+    "name": {
+      "en": "Band terminal knee extension"
+    },
+    "equipment": "band",
+    "group": "legs",
+    "mode": "rep",
+    "duration": 3,
+    "video": "videos/wger_2494.mp4",
+    "poster": "posters/wger_2494.jpg",
+    "posterPhase": 0.5
   }
 ]
