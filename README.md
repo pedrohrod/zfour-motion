@@ -71,4 +71,4 @@ The renderer checks the pose at phase 0 against phase 1 before encoding and omit
 
 ## Credits
 
-Exercise metadata adapted from [MoveKit](https://movekit.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [ATTRIBUTION.md](ATTRIBUTION.md) for changes and attribution. The repository uses locally generated media. The dataset license covers only the attributed metadata. No separate license has been selected for the code or animations.
+Exercise metadata adapted from [MoveKit](https://movekit.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [ATTRIBUTION.md](ATTRIBUTION.md) for changes and attribution. The repository uses locally generated media. The code and the media rendered by this project (`videos/`, `posters/`, `themes/`, `preview.mp4`) are released under the [MIT License](LICENSE). The exercise metadata adapted from MoveKit in `data/` stays under CC BY 4.0, with the attribution in [ATTRIBUTION.md](ATTRIBUTION.md).
