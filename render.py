@@ -16,7 +16,7 @@ def render(key):
     assert np.max(abs(start.astype(int)-frame(key,1)))<=1,key
     Image.fromarray(frame(key,spec['posterPhase'])).save(spec['poster'],quality=94)
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-s','540x540','-pix_fmt','rgb24','-r',str(FPS),'-i','-',
-        '-an','-c:v','libx264','-threads','2','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart',spec['video']]
+        '-an','-c:v','libx264','-threads','2','-crf','21','-pix_fmt','yuv420p','-movflags','+faststart',spec['video']]
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
         for j in range(count):
             img=start if spec['mode']=='hold' or not j else frame(key,j/count)

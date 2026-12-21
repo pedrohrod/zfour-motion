@@ -1,0 +1,4184 @@
+[
+  {
+    "slug": "2-to-1-landing",
+    "moveKitId": "589",
+    "exerciseId": "mk_589",
+    "status": "experimental"
+  },
+  {
+    "slug": "90-90-hip-switches",
+    "moveKitId": "413",
+    "exerciseId": "mk_413",
+    "status": "experimental"
+  },
+  {
+    "slug": "abdominals-stretch-variation-four",
+    "moveKitId": "1",
+    "exerciseId": "mk_1",
+    "status": "experimental"
+  },
+  {
+    "slug": "abdominals-stretch-variation-one",
+    "moveKitId": "2",
+    "exerciseId": "mk_2",
+    "status": "experimental"
+  },
+  {
+    "slug": "abdominals-stretch-variation-three",
+    "moveKitId": "3",
+    "exerciseId": "mk_3",
+    "status": "experimental"
+  },
+  {
+    "slug": "abdominals-stretch-variation-two",
+    "moveKitId": "4",
+    "exerciseId": "mk_4",
+    "status": "experimental"
+  },
+  {
+    "slug": "adductor-groin-stretch",
+    "moveKitId": "414",
+    "exerciseId": "mk_414",
+    "status": "experimental"
+  },
+  {
+    "slug": "alternating-hammer-curl",
+    "moveKitId": "415",
+    "exerciseId": "mk_415",
+    "status": "experimental"
+  },
+  {
+    "slug": "anti-gravity-press",
+    "moveKitId": "578",
+    "exerciseId": "mk_578",
+    "status": "experimental"
+  },
+  {
+    "slug": "arc-trainer",
+    "moveKitId": "207",
+    "exerciseId": "mk_207",
+    "status": "experimental"
+  },
+  {
+    "slug": "archer-push-up",
+    "moveKitId": "416",
+    "exerciseId": "mk_416",
+    "status": "experimental"
+  },
+  {
+    "slug": "arm-circles-front-back",
+    "moveKitId": "417",
+    "exerciseId": "mk_417",
+    "status": "experimental"
+  },
+  {
+    "slug": "arnold-press",
+    "moveKitId": "208",
+    "exerciseId": "mk_208",
+    "status": "experimental"
+  },
+  {
+    "slug": "assault-bike",
+    "moveKitId": "209",
+    "exerciseId": "mk_209",
+    "status": "experimental"
+  },
+  {
+    "slug": "assisted-pistol-squat",
+    "moveKitId": "418",
+    "exerciseId": "mk_418",
+    "status": "experimental"
+  },
+  {
+    "slug": "b-stance-hip-thrust",
+    "moveKitId": "210",
+    "exerciseId": "mk_210",
+    "status": "experimental"
+  },
+  {
+    "slug": "back-extension",
+    "moveKitId": "211",
+    "exerciseId": "wger_1348",
+    "status": "base-match"
+  },
+  {
+    "slug": "backpack-curls",
+    "moveKitId": "419",
+    "exerciseId": "mk_419",
+    "status": "experimental"
+  },
+  {
+    "slug": "backpack-row",
+    "moveKitId": "420",
+    "exerciseId": "mk_420",
+    "status": "experimental"
+  },
+  {
+    "slug": "backstroke-swim",
+    "moveKitId": "212",
+    "exerciseId": "mk_212",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-assisted-pull-up",
+    "moveKitId": "213",
+    "exerciseId": "mk_213",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-curl",
+    "moveKitId": "5",
+    "exerciseId": "mk_5",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-external-rotation",
+    "moveKitId": "214",
+    "exerciseId": "mk_214",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-glute-bridge",
+    "moveKitId": "215",
+    "exerciseId": "mk_215",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-good-morning",
+    "moveKitId": "421",
+    "exerciseId": "mk_421",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-high-face-pull",
+    "moveKitId": "6",
+    "exerciseId": "wger_1732",
+    "status": "base-match"
+  },
+  {
+    "slug": "band-hip-abduction",
+    "moveKitId": "7",
+    "exerciseId": "mk_7",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-internal-rotation-endurance-test",
+    "moveKitId": "590",
+    "exerciseId": "mk_590",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-kneeling-pulldown",
+    "moveKitId": "8",
+    "exerciseId": "mk_8",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-lateral-raise",
+    "moveKitId": "9",
+    "exerciseId": "mk_9",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-leg-curl",
+    "moveKitId": "216",
+    "exerciseId": "mk_216",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-overhead-press",
+    "moveKitId": "217",
+    "exerciseId": "mk_217",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-pull-through",
+    "moveKitId": "422",
+    "exerciseId": "mk_422",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-pullover",
+    "moveKitId": "10",
+    "exerciseId": "mk_10",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-romanian-deadlift",
+    "moveKitId": "11",
+    "exerciseId": "mk_11",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-row",
+    "moveKitId": "12",
+    "exerciseId": "mk_12",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-seated-pulldown",
+    "moveKitId": "13",
+    "exerciseId": "mk_13",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-shoulder-dislocates",
+    "moveKitId": "423",
+    "exerciseId": "mk_423",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-shrug",
+    "moveKitId": "14",
+    "exerciseId": "mk_14",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-single-arm-lateral-raise",
+    "moveKitId": "15",
+    "exerciseId": "mk_15",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-squat",
+    "moveKitId": "218",
+    "exerciseId": "mk_218",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-straight-arm-pulldown",
+    "moveKitId": "424",
+    "exerciseId": "mk_424",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-tricep-kickbacks",
+    "moveKitId": "425",
+    "exerciseId": "mk_425",
+    "status": "experimental"
+  },
+  {
+    "slug": "band-wood-chopper",
+    "moveKitId": "16",
+    "exerciseId": "mk_16",
+    "status": "experimental"
+  },
+  {
+    "slug": "banded-ankle-dorsiflexion-mobilization",
+    "moveKitId": "426",
+    "exerciseId": "wger_1865",
+    "status": "base-match"
+  },
+  {
+    "slug": "banded-clamshell",
+    "moveKitId": "427",
+    "exerciseId": "mk_427",
+    "status": "experimental"
+  },
+  {
+    "slug": "banded-eccentric-tibialis-raise",
+    "moveKitId": "428",
+    "exerciseId": "mk_428",
+    "status": "experimental"
+  },
+  {
+    "slug": "banded-monster-walk",
+    "moveKitId": "583",
+    "exerciseId": "mk_583",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-banded-back-squat",
+    "moveKitId": "17",
+    "exerciseId": "mk_17",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-behind-the-back-30-degree-shrug",
+    "moveKitId": "18",
+    "exerciseId": "mk_18",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-bench-press",
+    "moveKitId": "19",
+    "exerciseId": "wger_73",
+    "status": "base-match"
+  },
+  {
+    "slug": "barbell-bent-over-row",
+    "moveKitId": "20",
+    "exerciseId": "mk_20",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-bent-over-row-overhand",
+    "moveKitId": "219",
+    "exerciseId": "mk_219",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-box-squats",
+    "moveKitId": "584",
+    "exerciseId": "mk_584",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-bulgarian-split-squat",
+    "moveKitId": "591",
+    "exerciseId": "mk_591",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-clean-and-jerk",
+    "moveKitId": "429",
+    "exerciseId": "mk_429",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-clean-and-press",
+    "moveKitId": "21",
+    "exerciseId": "mk_21",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-close-grip-bench-press",
+    "moveKitId": "22",
+    "exerciseId": "mk_22",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-curl",
+    "moveKitId": "23",
+    "exerciseId": "mk_23",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-deadlift",
+    "moveKitId": "24",
+    "exerciseId": "wger_184",
+    "status": "base-match"
+  },
+  {
+    "slug": "barbell-drag-curl",
+    "moveKitId": "25",
+    "exerciseId": "mk_25",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-floor-press",
+    "moveKitId": "220",
+    "exerciseId": "mk_220",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-forward-lunges",
+    "moveKitId": "592",
+    "exerciseId": "mk_592",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-front-rack-step-up-knee-drive",
+    "moveKitId": "26",
+    "exerciseId": "mk_26",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-front-raise",
+    "moveKitId": "593",
+    "exerciseId": "mk_593",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-glute-bridge",
+    "moveKitId": "430",
+    "exerciseId": "mk_430",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-hack-squat",
+    "moveKitId": "431",
+    "exerciseId": "mk_431",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-high-incline-bench-press",
+    "moveKitId": "27",
+    "exerciseId": "mk_27",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-hip-thrust",
+    "moveKitId": "221",
+    "exerciseId": "wger_294",
+    "status": "base-match"
+  },
+  {
+    "slug": "barbell-incline-bench-press",
+    "moveKitId": "28",
+    "exerciseId": "mk_28",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-landmine-row",
+    "moveKitId": "432",
+    "exerciseId": "mk_432",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-lunge",
+    "moveKitId": "433",
+    "exerciseId": "mk_433",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-muscle-snatch",
+    "moveKitId": "29",
+    "exerciseId": "mk_29",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-overhead-press",
+    "moveKitId": "30",
+    "exerciseId": "wger_1893",
+    "status": "base-match"
+  },
+  {
+    "slug": "barbell-power-snatch",
+    "moveKitId": "31",
+    "exerciseId": "mk_31",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-pullover",
+    "moveKitId": "32",
+    "exerciseId": "mk_32",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-rack-pull",
+    "moveKitId": "33",
+    "exerciseId": "mk_33",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-rear-delt-row",
+    "moveKitId": "434",
+    "exerciseId": "mk_434",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-reverse-lunge",
+    "moveKitId": "222",
+    "exerciseId": "mk_222",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-romanian-deadlift",
+    "moveKitId": "223",
+    "exerciseId": "mk_223",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-shrug",
+    "moveKitId": "34",
+    "exerciseId": "mk_34",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-skullcrusher",
+    "moveKitId": "435",
+    "exerciseId": "mk_435",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-snatch",
+    "moveKitId": "35",
+    "exerciseId": "mk_35",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-spinal-jefferson-curl",
+    "moveKitId": "36",
+    "exerciseId": "mk_36",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-split-squat",
+    "moveKitId": "37",
+    "exerciseId": "mk_37",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-squat",
+    "moveKitId": "38",
+    "exerciseId": "mk_38",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-step-up-knee-drive",
+    "moveKitId": "39",
+    "exerciseId": "mk_39",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-stiff-leg-deadlifts",
+    "moveKitId": "40",
+    "exerciseId": "mk_40",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-thruster",
+    "moveKitId": "41",
+    "exerciseId": "mk_41",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-upright-row",
+    "moveKitId": "42",
+    "exerciseId": "mk_42",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-walking-lunge",
+    "moveKitId": "436",
+    "exerciseId": "mk_436",
+    "status": "experimental"
+  },
+  {
+    "slug": "barbell-wrist-curl",
+    "moveKitId": "43",
+    "exerciseId": "mk_43",
+    "status": "experimental"
+  },
+  {
+    "slug": "battle-ropes",
+    "moveKitId": "224",
+    "exerciseId": "mk_224",
+    "status": "experimental"
+  },
+  {
+    "slug": "bayesian-curl",
+    "moveKitId": "225",
+    "exerciseId": "mk_225",
+    "status": "experimental"
+  },
+  {
+    "slug": "bear-crawl",
+    "moveKitId": "579",
+    "exerciseId": "mk_579",
+    "status": "experimental"
+  },
+  {
+    "slug": "behind-the-neck-press",
+    "moveKitId": "226",
+    "exerciseId": "mk_226",
+    "status": "experimental"
+  },
+  {
+    "slug": "belt-squat",
+    "moveKitId": "227",
+    "exerciseId": "mk_227",
+    "status": "experimental"
+  },
+  {
+    "slug": "bench-dips",
+    "moveKitId": "44",
+    "exerciseId": "mk_44",
+    "status": "experimental"
+  },
+  {
+    "slug": "bench-dragon-flag",
+    "moveKitId": "594",
+    "exerciseId": "mk_594",
+    "status": "experimental"
+  },
+  {
+    "slug": "bent-knee-soleus-raise",
+    "moveKitId": "437",
+    "exerciseId": "mk_437",
+    "status": "experimental"
+  },
+  {
+    "slug": "bicycle-crunches",
+    "moveKitId": "438",
+    "exerciseId": "mk_438",
+    "status": "experimental"
+  },
+  {
+    "slug": "bird-dog",
+    "moveKitId": "228",
+    "exerciseId": "bird_dog",
+    "status": "base-match"
+  },
+  {
+    "slug": "body-saw",
+    "moveKitId": "595",
+    "exerciseId": "mk_595",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-alternating-lateral-lunge",
+    "moveKitId": "45",
+    "exerciseId": "mk_45",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-alternating-reverse-lunges",
+    "moveKitId": "46",
+    "exerciseId": "mk_46",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-box-squat",
+    "moveKitId": "47",
+    "exerciseId": "mk_47",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-deadlift",
+    "moveKitId": "48",
+    "exerciseId": "mk_48",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-deficit-reverse-lunge",
+    "moveKitId": "439",
+    "exerciseId": "mk_439",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-donkey-calf-raise",
+    "moveKitId": "49",
+    "exerciseId": "mk_49",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-elevated-push-up",
+    "moveKitId": "50",
+    "exerciseId": "incline_push_up",
+    "status": "base-match"
+  },
+  {
+    "slug": "bodyweight-hip-abduction",
+    "moveKitId": "51",
+    "exerciseId": "mk_51",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-knee-push-ups",
+    "moveKitId": "52",
+    "exerciseId": "mk_52",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-reverse-lunge",
+    "moveKitId": "53",
+    "exerciseId": "mk_53",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-russian-twist",
+    "moveKitId": "54",
+    "exerciseId": "mk_54",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-spinal-jefferson-curl",
+    "moveKitId": "55",
+    "exerciseId": "mk_55",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-squat",
+    "moveKitId": "56",
+    "exerciseId": "squat",
+    "status": "base-match"
+  },
+  {
+    "slug": "bodyweight-squat-to-stand",
+    "moveKitId": "440",
+    "exerciseId": "mk_440",
+    "status": "experimental"
+  },
+  {
+    "slug": "bodyweight-step-up",
+    "moveKitId": "596",
+    "exerciseId": "step_up",
+    "status": "base-match"
+  },
+  {
+    "slug": "bounds",
+    "moveKitId": "441",
+    "exerciseId": "mk_441",
+    "status": "experimental"
+  },
+  {
+    "slug": "box-jump",
+    "moveKitId": "57",
+    "exerciseId": "mk_57",
+    "status": "experimental"
+  },
+  {
+    "slug": "bradford-press",
+    "moveKitId": "442",
+    "exerciseId": "mk_442",
+    "status": "experimental"
+  },
+  {
+    "slug": "breaststroke-swim",
+    "moveKitId": "229",
+    "exerciseId": "mk_229",
+    "status": "experimental"
+  },
+  {
+    "slug": "broad-jump",
+    "moveKitId": "566",
+    "exerciseId": "mk_566",
+    "status": "experimental"
+  },
+  {
+    "slug": "broomstick-pass-throughs",
+    "moveKitId": "443",
+    "exerciseId": "mk_443",
+    "status": "experimental"
+  },
+  {
+    "slug": "bulgarian-split-squat",
+    "moveKitId": "58",
+    "exerciseId": "mk_58",
+    "status": "experimental"
+  },
+  {
+    "slug": "burpee",
+    "moveKitId": "59",
+    "exerciseId": "mk_59",
+    "status": "experimental"
+  },
+  {
+    "slug": "butterfly-swim",
+    "moveKitId": "230",
+    "exerciseId": "mk_230",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-30-degree-shrug",
+    "moveKitId": "60",
+    "exerciseId": "mk_60",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bar-curl",
+    "moveKitId": "61",
+    "exerciseId": "mk_61",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bar-face-pull",
+    "moveKitId": "62",
+    "exerciseId": "mk_62",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bar-pushdown",
+    "moveKitId": "63",
+    "exerciseId": "mk_63",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bar-reverse-grip-curl",
+    "moveKitId": "597",
+    "exerciseId": "mk_597",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bench-chest-fly",
+    "moveKitId": "64",
+    "exerciseId": "mk_64",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bench-press",
+    "moveKitId": "65",
+    "exerciseId": "mk_65",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-bench-straight-leg-kickback",
+    "moveKitId": "66",
+    "exerciseId": "mk_66",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-chest-press",
+    "moveKitId": "67",
+    "exerciseId": "mk_67",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-chop",
+    "moveKitId": "444",
+    "exerciseId": "mk_444",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-crossover-rear-delt-fly",
+    "moveKitId": "598",
+    "exerciseId": "mk_598",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-decline-bench-press",
+    "moveKitId": "68",
+    "exerciseId": "mk_68",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-external-rotation",
+    "moveKitId": "231",
+    "exerciseId": "mk_231",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-front-raise",
+    "moveKitId": "232",
+    "exerciseId": "mk_232",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-high-to-low-fly",
+    "moveKitId": "233",
+    "exerciseId": "mk_233",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-hip-abduction",
+    "moveKitId": "234",
+    "exerciseId": "mk_234",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-incline-bench-press",
+    "moveKitId": "69",
+    "exerciseId": "mk_69",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-kickback",
+    "moveKitId": "235",
+    "exerciseId": "mk_235",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-low-single-arm-lateral-raise",
+    "moveKitId": "236",
+    "exerciseId": "mk_236",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-low-to-high-fly",
+    "moveKitId": "237",
+    "exerciseId": "mk_237",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-overhead-press",
+    "moveKitId": "70",
+    "exerciseId": "mk_70",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-overhead-straight-bar-extensions",
+    "moveKitId": "445",
+    "exerciseId": "mk_445",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-overhead-tricep-press",
+    "moveKitId": "599",
+    "exerciseId": "mk_599",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-pallof-press",
+    "moveKitId": "446",
+    "exerciseId": "mk_446",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-pec-fly",
+    "moveKitId": "71",
+    "exerciseId": "mk_71",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-pull-through",
+    "moveKitId": "238",
+    "exerciseId": "mk_238",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-rope-hammer-curl",
+    "moveKitId": "239",
+    "exerciseId": "mk_239",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-rope-kneeling-face-pull",
+    "moveKitId": "73",
+    "exerciseId": "mk_73",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-rope-overhead-tricep-extension",
+    "moveKitId": "240",
+    "exerciseId": "mk_240",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-rope-pullover",
+    "moveKitId": "241",
+    "exerciseId": "mk_241",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-rope-pushdown",
+    "moveKitId": "74",
+    "exerciseId": "mk_74",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-rope-upright-row",
+    "moveKitId": "600",
+    "exerciseId": "mk_600",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-row-bar-standing-row",
+    "moveKitId": "75",
+    "exerciseId": "mk_75",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-seated-rope-face-pull",
+    "moveKitId": "76",
+    "exerciseId": "mk_76",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-seated-single-arm-row",
+    "moveKitId": "601",
+    "exerciseId": "mk_601",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-side-bend",
+    "moveKitId": "77",
+    "exerciseId": "mk_77",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-single-arm-high-row-bench-supported",
+    "moveKitId": "602",
+    "exerciseId": "mk_602",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-single-arm-neutral-grip-row",
+    "moveKitId": "78",
+    "exerciseId": "mk_78",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-single-arm-rear-delt-row",
+    "moveKitId": "447",
+    "exerciseId": "mk_447",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-single-arm-rope-pushdown",
+    "moveKitId": "79",
+    "exerciseId": "mk_79",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-single-arm-underhand-grip-row",
+    "moveKitId": "80",
+    "exerciseId": "mk_80",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-single-leg-laying-leg-curl",
+    "moveKitId": "242",
+    "exerciseId": "mk_242",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-standing-low-to-high-wood-chopper",
+    "moveKitId": "81",
+    "exerciseId": "mk_81",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-standing-single-arm-chest-press",
+    "moveKitId": "82",
+    "exerciseId": "mk_82",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-supinating-row",
+    "moveKitId": "83",
+    "exerciseId": "mk_83",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-tricep-kickback",
+    "moveKitId": "448",
+    "exerciseId": "mk_448",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-upright-row",
+    "moveKitId": "603",
+    "exerciseId": "mk_603",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-wood-chopper",
+    "moveKitId": "84",
+    "exerciseId": "mk_84",
+    "status": "experimental"
+  },
+  {
+    "slug": "cable-wrist-curl",
+    "moveKitId": "243",
+    "exerciseId": "mk_243",
+    "status": "experimental"
+  },
+  {
+    "slug": "calf-raise-seated",
+    "moveKitId": "679",
+    "exerciseId": "mk_679",
+    "status": "experimental"
+  },
+  {
+    "slug": "captains-chair-knee-raise",
+    "moveKitId": "244",
+    "exerciseId": "mk_244",
+    "status": "experimental"
+  },
+  {
+    "slug": "cat-camel",
+    "moveKitId": "580",
+    "exerciseId": "mk_580",
+    "status": "experimental"
+  },
+  {
+    "slug": "chest-supported-dumbbell-row",
+    "moveKitId": "245",
+    "exerciseId": "wger_1283",
+    "status": "base-match"
+  },
+  {
+    "slug": "chest-supported-t-bar-row",
+    "moveKitId": "246",
+    "exerciseId": "mk_246",
+    "status": "experimental"
+  },
+  {
+    "slug": "chin-ups",
+    "moveKitId": "85",
+    "exerciseId": "mk_85",
+    "status": "experimental"
+  },
+  {
+    "slug": "close-grip-barbell-curl",
+    "moveKitId": "247",
+    "exerciseId": "mk_247",
+    "status": "experimental"
+  },
+  {
+    "slug": "close-grip-incline-push-up",
+    "moveKitId": "449",
+    "exerciseId": "mk_449",
+    "status": "experimental"
+  },
+  {
+    "slug": "controlled-forearm-pronation-supination",
+    "moveKitId": "450",
+    "exerciseId": "mk_450",
+    "status": "experimental"
+  },
+  {
+    "slug": "copenhagen-plank",
+    "moveKitId": "451",
+    "exerciseId": "mk_451",
+    "status": "experimental"
+  },
+  {
+    "slug": "cossack-squat",
+    "moveKitId": "248",
+    "exerciseId": "mk_248",
+    "status": "experimental"
+  },
+  {
+    "slug": "cross-body-cable-tricep-extension",
+    "moveKitId": "452",
+    "exerciseId": "mk_452",
+    "status": "experimental"
+  },
+  {
+    "slug": "cross-body-hammer-curl",
+    "moveKitId": "249",
+    "exerciseId": "mk_249",
+    "status": "experimental"
+  },
+  {
+    "slug": "crunches",
+    "moveKitId": "567",
+    "exerciseId": "wger_167",
+    "status": "base-match"
+  },
+  {
+    "slug": "cuban-press",
+    "moveKitId": "250",
+    "exerciseId": "mk_250",
+    "status": "experimental"
+  },
+  {
+    "slug": "cycling-cooldown",
+    "moveKitId": "251",
+    "exerciseId": "mk_251",
+    "status": "experimental"
+  },
+  {
+    "slug": "cycling-intervals",
+    "moveKitId": "252",
+    "exerciseId": "mk_252",
+    "status": "experimental"
+  },
+  {
+    "slug": "cycling-sprint",
+    "moveKitId": "253",
+    "exerciseId": "mk_253",
+    "status": "experimental"
+  },
+  {
+    "slug": "cycling-warmup",
+    "moveKitId": "254",
+    "exerciseId": "mk_254",
+    "status": "experimental"
+  },
+  {
+    "slug": "dead-bug",
+    "moveKitId": "255",
+    "exerciseId": "dead_bug",
+    "status": "base-match"
+  },
+  {
+    "slug": "dead-bug-weighted",
+    "moveKitId": "453",
+    "exerciseId": "mk_453",
+    "status": "experimental"
+  },
+  {
+    "slug": "dead-hang",
+    "moveKitId": "256",
+    "exerciseId": "mk_256",
+    "status": "experimental"
+  },
+  {
+    "slug": "decline-barbell-bench-press",
+    "moveKitId": "257",
+    "exerciseId": "mk_257",
+    "status": "experimental"
+  },
+  {
+    "slug": "decline-crunch",
+    "moveKitId": "258",
+    "exerciseId": "mk_258",
+    "status": "experimental"
+  },
+  {
+    "slug": "decline-machine-chest-press",
+    "moveKitId": "259",
+    "exerciseId": "mk_259",
+    "status": "experimental"
+  },
+  {
+    "slug": "decline-push-up",
+    "moveKitId": "86",
+    "exerciseId": "mk_86",
+    "status": "experimental"
+  },
+  {
+    "slug": "decline-sit-up",
+    "moveKitId": "260",
+    "exerciseId": "mk_260",
+    "status": "experimental"
+  },
+  {
+    "slug": "deficit-barbell-romanian-deadlift",
+    "moveKitId": "454",
+    "exerciseId": "mk_454",
+    "status": "experimental"
+  },
+  {
+    "slug": "deficit-deadlift",
+    "moveKitId": "261",
+    "exerciseId": "mk_261",
+    "status": "experimental"
+  },
+  {
+    "slug": "deficit-dumbbell-romanian-deadlift",
+    "moveKitId": "262",
+    "exerciseId": "mk_262",
+    "status": "experimental"
+  },
+  {
+    "slug": "devil-press",
+    "moveKitId": "680",
+    "exerciseId": "wger_1556",
+    "status": "base-match"
+  },
+  {
+    "slug": "diamond-push-ups",
+    "moveKitId": "87",
+    "exerciseId": "mk_87",
+    "status": "experimental"
+  },
+  {
+    "slug": "dip-bar-knee-raise",
+    "moveKitId": "604",
+    "exerciseId": "mk_604",
+    "status": "experimental"
+  },
+  {
+    "slug": "double-kettlebell-clean-and-press",
+    "moveKitId": "455",
+    "exerciseId": "mk_455",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-alternating-forward-lunge",
+    "moveKitId": "88",
+    "exerciseId": "mk_88",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-back-extension",
+    "moveKitId": "263",
+    "exerciseId": "mk_263",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-bench-press",
+    "moveKitId": "89",
+    "exerciseId": "mk_89",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-bulgarian-split-squat",
+    "moveKitId": "90",
+    "exerciseId": "mk_90",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-chest-fly",
+    "moveKitId": "91",
+    "exerciseId": "mk_91",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-close-grip-push-up",
+    "moveKitId": "456",
+    "exerciseId": "mk_456",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-concentration-curl",
+    "moveKitId": "92",
+    "exerciseId": "mk_92",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-cossack-squat",
+    "moveKitId": "264",
+    "exerciseId": "mk_264",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-cross-body-romanian-deadlift",
+    "moveKitId": "93",
+    "exerciseId": "mk_93",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-curl",
+    "moveKitId": "94",
+    "exerciseId": "mk_94",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-deadlift",
+    "moveKitId": "265",
+    "exerciseId": "mk_265",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-decline-bench-press",
+    "moveKitId": "95",
+    "exerciseId": "mk_95",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-decline-chest-fly",
+    "moveKitId": "96",
+    "exerciseId": "mk_96",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-decline-crunch-behind-head",
+    "moveKitId": "457",
+    "exerciseId": "mk_457",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-decline-skullcrusher",
+    "moveKitId": "97",
+    "exerciseId": "mk_97",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-farmer-carry",
+    "moveKitId": "568",
+    "exerciseId": "mk_568",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-feet-elevated-glute-bridge",
+    "moveKitId": "98",
+    "exerciseId": "mk_98",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-figure-four-heels-elevated-hip-thrust",
+    "moveKitId": "99",
+    "exerciseId": "mk_99",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-front-raise",
+    "moveKitId": "100",
+    "exerciseId": "mk_100",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-front-squat",
+    "moveKitId": "266",
+    "exerciseId": "mk_266",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-front-squat-tempo",
+    "moveKitId": "267",
+    "exerciseId": "mk_267",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-goblet-alternating-curtsy-lunge",
+    "moveKitId": "101",
+    "exerciseId": "mk_101",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-goblet-bulgarian-split-squat",
+    "moveKitId": "102",
+    "exerciseId": "mk_102",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-goblet-forward-lunge",
+    "moveKitId": "103",
+    "exerciseId": "mk_103",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-goblet-reverse-lunge",
+    "moveKitId": "104",
+    "exerciseId": "mk_104",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-goblet-split-squat",
+    "moveKitId": "105",
+    "exerciseId": "mk_105",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-goblet-squat",
+    "moveKitId": "106",
+    "exerciseId": "mk_106",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-good-morning",
+    "moveKitId": "585",
+    "exerciseId": "mk_585",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-halo",
+    "moveKitId": "458",
+    "exerciseId": "mk_458",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-hammer-curl",
+    "moveKitId": "107",
+    "exerciseId": "mk_107",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-hammer-preacher-curl",
+    "moveKitId": "569",
+    "exerciseId": "mk_569",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-heels-elevated-hip-thrust",
+    "moveKitId": "108",
+    "exerciseId": "mk_108",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-incline-bench-press",
+    "moveKitId": "109",
+    "exerciseId": "mk_109",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-incline-chest-fly",
+    "moveKitId": "110",
+    "exerciseId": "mk_110",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-incline-curl",
+    "moveKitId": "111",
+    "exerciseId": "mk_111",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-incline-front-raise",
+    "moveKitId": "112",
+    "exerciseId": "mk_112",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-incline-hammer-curl",
+    "moveKitId": "113",
+    "exerciseId": "mk_113",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-incline-row",
+    "moveKitId": "459",
+    "exerciseId": "wger_1283",
+    "status": "base-match"
+  },
+  {
+    "slug": "dumbbell-lateral-lunge",
+    "moveKitId": "268",
+    "exerciseId": "mk_268",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-lateral-raise",
+    "moveKitId": "114",
+    "exerciseId": "mk_114",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-laying-reverse-fly",
+    "moveKitId": "115",
+    "exerciseId": "mk_115",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-leg-curl",
+    "moveKitId": "116",
+    "exerciseId": "mk_116",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-lying-single-arm-rear-lateral-raise",
+    "moveKitId": "460",
+    "exerciseId": "mk_460",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-neutral-grip-bent-over-row",
+    "moveKitId": "461",
+    "exerciseId": "mk_461",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-neutral-high-incline-bench-press",
+    "moveKitId": "462",
+    "exerciseId": "mk_462",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-overhead-squat",
+    "moveKitId": "269",
+    "exerciseId": "mk_269",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-preacher-curl",
+    "moveKitId": "117",
+    "exerciseId": "mk_117",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-pullover",
+    "moveKitId": "463",
+    "exerciseId": "mk_463",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-push-press",
+    "moveKitId": "270",
+    "exerciseId": "mk_270",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-rear-delt-fly",
+    "moveKitId": "118",
+    "exerciseId": "mk_118",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-reverse-lunge",
+    "moveKitId": "570",
+    "exerciseId": "mk_570",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-row-bilateral",
+    "moveKitId": "119",
+    "exerciseId": "bent_over_row",
+    "status": "base-match"
+  },
+  {
+    "slug": "dumbbell-row-unilateral",
+    "moveKitId": "120",
+    "exerciseId": "wger_81",
+    "status": "base-match"
+  },
+  {
+    "slug": "dumbbell-russian-twist",
+    "moveKitId": "121",
+    "exerciseId": "wger_1193",
+    "status": "base-match"
+  },
+  {
+    "slug": "dumbbell-seated-full-lateral-raise",
+    "moveKitId": "464",
+    "exerciseId": "mk_464",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-seated-lateral-raises",
+    "moveKitId": "465",
+    "exerciseId": "mk_465",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-seated-overhead-press",
+    "moveKitId": "122",
+    "exerciseId": "mk_122",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-seated-overhead-tricep-extension",
+    "moveKitId": "123",
+    "exerciseId": "mk_123",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-seated-rear-delt-fly",
+    "moveKitId": "124",
+    "exerciseId": "mk_124",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-seated-shrug",
+    "moveKitId": "125",
+    "exerciseId": "mk_125",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-shrug",
+    "moveKitId": "126",
+    "exerciseId": "mk_126",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-side-bend",
+    "moveKitId": "127",
+    "exerciseId": "wger_1650",
+    "status": "base-match"
+  },
+  {
+    "slug": "dumbbell-side-plank",
+    "moveKitId": "466",
+    "exerciseId": "mk_466",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-arm-chest-press",
+    "moveKitId": "128",
+    "exerciseId": "mk_128",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-arm-clean-and-press",
+    "moveKitId": "129",
+    "exerciseId": "mk_129",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-arm-incline-bench-preacher-curl",
+    "moveKitId": "467",
+    "exerciseId": "mk_467",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-arm-neutral-overhead-press",
+    "moveKitId": "468",
+    "exerciseId": "mk_468",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-arm-row",
+    "moveKitId": "130",
+    "exerciseId": "wger_81",
+    "status": "base-match"
+  },
+  {
+    "slug": "dumbbell-single-arm-upright-row",
+    "moveKitId": "469",
+    "exerciseId": "mk_469",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-leg-calf-raise",
+    "moveKitId": "131",
+    "exerciseId": "mk_131",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-single-leg-hip-thrust",
+    "moveKitId": "271",
+    "exerciseId": "mk_271",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-situp",
+    "moveKitId": "132",
+    "exerciseId": "mk_132",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-skullcrusher",
+    "moveKitId": "133",
+    "exerciseId": "mk_133",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-spinal-jefferson-curl",
+    "moveKitId": "134",
+    "exerciseId": "mk_134",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-squat",
+    "moveKitId": "470",
+    "exerciseId": "mk_470",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-standing-single-arm-curl",
+    "moveKitId": "135",
+    "exerciseId": "mk_135",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-standing-single-arm-hammer-curl",
+    "moveKitId": "136",
+    "exerciseId": "mk_136",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-step-up-high",
+    "moveKitId": "586",
+    "exerciseId": "mk_586",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-step-up-low",
+    "moveKitId": "272",
+    "exerciseId": "mk_272",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-stiff-leg-deadlift",
+    "moveKitId": "471",
+    "exerciseId": "mk_471",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-suitcase-carry",
+    "moveKitId": "472",
+    "exerciseId": "mk_472",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-sumo-squat",
+    "moveKitId": "137",
+    "exerciseId": "mk_137",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-superman",
+    "moveKitId": "138",
+    "exerciseId": "mk_138",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-thruster",
+    "moveKitId": "139",
+    "exerciseId": "mk_139",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-tibialis-raise",
+    "moveKitId": "473",
+    "exerciseId": "mk_473",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-tricep-kickback",
+    "moveKitId": "140",
+    "exerciseId": "mk_140",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-turkish-get-up",
+    "moveKitId": "474",
+    "exerciseId": "mk_474",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-upright-row",
+    "moveKitId": "141",
+    "exerciseId": "mk_141",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-walking-lunges",
+    "moveKitId": "475",
+    "exerciseId": "mk_475",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-windmill",
+    "moveKitId": "476",
+    "exerciseId": "mk_476",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-wrist-curl",
+    "moveKitId": "142",
+    "exerciseId": "mk_142",
+    "status": "experimental"
+  },
+  {
+    "slug": "dumbbell-wrist-extension",
+    "moveKitId": "143",
+    "exerciseId": "mk_143",
+    "status": "experimental"
+  },
+  {
+    "slug": "eccentric-calf-lowers",
+    "moveKitId": "477",
+    "exerciseId": "mk_477",
+    "status": "experimental"
+  },
+  {
+    "slug": "eccentric-nordic-assisted",
+    "moveKitId": "605",
+    "exerciseId": "mk_605",
+    "status": "experimental"
+  },
+  {
+    "slug": "elbow-side-plank",
+    "moveKitId": "144",
+    "exerciseId": "side_plank",
+    "status": "base-match"
+  },
+  {
+    "slug": "elliptical",
+    "moveKitId": "273",
+    "exerciseId": "mk_273",
+    "status": "experimental"
+  },
+  {
+    "slug": "ez-bar-preacher-curl",
+    "moveKitId": "145",
+    "exerciseId": "mk_145",
+    "status": "experimental"
+  },
+  {
+    "slug": "ez-bar-reverse-preacher-curl",
+    "moveKitId": "146",
+    "exerciseId": "mk_146",
+    "status": "experimental"
+  },
+  {
+    "slug": "ez-bar-skullcrusher",
+    "moveKitId": "478",
+    "exerciseId": "mk_478",
+    "status": "experimental"
+  },
+  {
+    "slug": "ez-bar-upright-row",
+    "moveKitId": "606",
+    "exerciseId": "mk_606",
+    "status": "experimental"
+  },
+  {
+    "slug": "fire-hydrants",
+    "moveKitId": "479",
+    "exerciseId": "mk_479",
+    "status": "experimental"
+  },
+  {
+    "slug": "floor-press",
+    "moveKitId": "274",
+    "exerciseId": "wger_1084",
+    "status": "base-match"
+  },
+  {
+    "slug": "foot-assisted-pull-up",
+    "moveKitId": "681",
+    "exerciseId": "mk_681",
+    "status": "experimental"
+  },
+  {
+    "slug": "forward-lunge",
+    "moveKitId": "147",
+    "exerciseId": "lunge",
+    "status": "base-match"
+  },
+  {
+    "slug": "freestyle-swim",
+    "moveKitId": "275",
+    "exerciseId": "mk_275",
+    "status": "experimental"
+  },
+  {
+    "slug": "frog-pump",
+    "moveKitId": "276",
+    "exerciseId": "mk_276",
+    "status": "experimental"
+  },
+  {
+    "slug": "frog-rock-backs",
+    "moveKitId": "480",
+    "exerciseId": "mk_480",
+    "status": "experimental"
+  },
+  {
+    "slug": "front-foot-elevated-split-squat",
+    "moveKitId": "277",
+    "exerciseId": "mk_277",
+    "status": "experimental"
+  },
+  {
+    "slug": "front-plank",
+    "moveKitId": "278",
+    "exerciseId": "plank",
+    "status": "base-match"
+  },
+  {
+    "slug": "front-raise-and-pullover",
+    "moveKitId": "481",
+    "exerciseId": "mk_481",
+    "status": "experimental"
+  },
+  {
+    "slug": "front-squat",
+    "moveKitId": "279",
+    "exerciseId": "mk_279",
+    "status": "experimental"
+  },
+  {
+    "slug": "glute-bridge",
+    "moveKitId": "280",
+    "exerciseId": "glute_bridge",
+    "status": "base-match"
+  },
+  {
+    "slug": "glute-kickback-machine",
+    "moveKitId": "281",
+    "exerciseId": "mk_281",
+    "status": "experimental"
+  },
+  {
+    "slug": "goblet-squat-prying-hold",
+    "moveKitId": "571",
+    "exerciseId": "mk_571",
+    "status": "experimental"
+  },
+  {
+    "slug": "good-mornings",
+    "moveKitId": "148",
+    "exerciseId": "wger_1392",
+    "status": "base-match"
+  },
+  {
+    "slug": "half-kneeling-hip-flexor-rock",
+    "moveKitId": "482",
+    "exerciseId": "mk_482",
+    "status": "experimental"
+  },
+  {
+    "slug": "hammer-strength-high-row",
+    "moveKitId": "282",
+    "exerciseId": "mk_282",
+    "status": "experimental"
+  },
+  {
+    "slug": "hammer-strength-iso-lateral-bench-press",
+    "moveKitId": "607",
+    "exerciseId": "mk_607",
+    "status": "experimental"
+  },
+  {
+    "slug": "hammer-strength-iso-lateral-row",
+    "moveKitId": "283",
+    "exerciseId": "mk_283",
+    "status": "experimental"
+  },
+  {
+    "slug": "hammer-strength-single-arm-high-row",
+    "moveKitId": "608",
+    "exerciseId": "mk_608",
+    "status": "experimental"
+  },
+  {
+    "slug": "hammer-strength-single-arm-iso-lateral-row",
+    "moveKitId": "609",
+    "exerciseId": "mk_609",
+    "status": "experimental"
+  },
+  {
+    "slug": "hamstring-curl",
+    "moveKitId": "284",
+    "exerciseId": "mk_284",
+    "status": "experimental"
+  },
+  {
+    "slug": "hand-plank",
+    "moveKitId": "149",
+    "exerciseId": "mk_149",
+    "status": "experimental"
+  },
+  {
+    "slug": "hang-clean",
+    "moveKitId": "285",
+    "exerciseId": "mk_285",
+    "status": "experimental"
+  },
+  {
+    "slug": "hang-power-clean",
+    "moveKitId": "286",
+    "exerciseId": "mk_286",
+    "status": "experimental"
+  },
+  {
+    "slug": "hang-snatch",
+    "moveKitId": "287",
+    "exerciseId": "mk_287",
+    "status": "experimental"
+  },
+  {
+    "slug": "hanging-knee-raises",
+    "moveKitId": "150",
+    "exerciseId": "mk_150",
+    "status": "experimental"
+  },
+  {
+    "slug": "hanging-leg-raise",
+    "moveKitId": "682",
+    "exerciseId": "mk_682",
+    "status": "experimental"
+  },
+  {
+    "slug": "heel-and-toe-walks",
+    "moveKitId": "483",
+    "exerciseId": "mk_483",
+    "status": "experimental"
+  },
+  {
+    "slug": "heel-elevated-dumbbell-front-squat",
+    "moveKitId": "484",
+    "exerciseId": "mk_484",
+    "status": "experimental"
+  },
+  {
+    "slug": "high-knees-running",
+    "moveKitId": "610",
+    "exerciseId": "mk_610",
+    "status": "experimental"
+  },
+  {
+    "slug": "hiking",
+    "moveKitId": "288",
+    "exerciseId": "mk_288",
+    "status": "experimental"
+  },
+  {
+    "slug": "hill-climb-repeats",
+    "moveKitId": "289",
+    "exerciseId": "mk_289",
+    "status": "experimental"
+  },
+  {
+    "slug": "hip-circles",
+    "moveKitId": "485",
+    "exerciseId": "wger_1862",
+    "status": "base-match"
+  },
+  {
+    "slug": "hip-hinge-drill",
+    "moveKitId": "486",
+    "exerciseId": "mk_486",
+    "status": "experimental"
+  },
+  {
+    "slug": "hip-hinge-speed-romanian-deadlift",
+    "moveKitId": "290",
+    "exerciseId": "mk_290",
+    "status": "experimental"
+  },
+  {
+    "slug": "hollow-body-hold",
+    "moveKitId": "611",
+    "exerciseId": "hollow_hold",
+    "status": "base-match"
+  },
+  {
+    "slug": "horizontal-leg-press-calf-press",
+    "moveKitId": "291",
+    "exerciseId": "mk_291",
+    "status": "experimental"
+  },
+  {
+    "slug": "incline-dumbbell-fly-with-twist",
+    "moveKitId": "487",
+    "exerciseId": "mk_487",
+    "status": "experimental"
+  },
+  {
+    "slug": "incline-machine-chest-press",
+    "moveKitId": "292",
+    "exerciseId": "mk_292",
+    "status": "experimental"
+  },
+  {
+    "slug": "incline-push-up",
+    "moveKitId": "151",
+    "exerciseId": "incline_push_up",
+    "status": "base-match"
+  },
+  {
+    "slug": "incline-push-up-depth-jump",
+    "moveKitId": "488",
+    "exerciseId": "mk_488",
+    "status": "experimental"
+  },
+  {
+    "slug": "incline-treadmill-walk",
+    "moveKitId": "293",
+    "exerciseId": "mk_293",
+    "status": "experimental"
+  },
+  {
+    "slug": "indoor-cycling-spin",
+    "moveKitId": "294",
+    "exerciseId": "mk_294",
+    "status": "experimental"
+  },
+  {
+    "slug": "inverted-row",
+    "moveKitId": "152",
+    "exerciseId": "mk_152",
+    "status": "experimental"
+  },
+  {
+    "slug": "jm-press",
+    "moveKitId": "295",
+    "exerciseId": "mk_295",
+    "status": "experimental"
+  },
+  {
+    "slug": "jump-rope",
+    "moveKitId": "296",
+    "exerciseId": "mk_296",
+    "status": "experimental"
+  },
+  {
+    "slug": "jump-squats",
+    "moveKitId": "153",
+    "exerciseId": "mk_153",
+    "status": "experimental"
+  },
+  {
+    "slug": "jumping-jack",
+    "moveKitId": "297",
+    "exerciseId": "mk_297",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-alternating-curtsy-lunge",
+    "moveKitId": "154",
+    "exerciseId": "mk_154",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-assisted-bulgarian-split-squat",
+    "moveKitId": "155",
+    "exerciseId": "mk_155",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-bench-press",
+    "moveKitId": "156",
+    "exerciseId": "mk_156",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-calf-raise",
+    "moveKitId": "157",
+    "exerciseId": "mk_157",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-curl",
+    "moveKitId": "158",
+    "exerciseId": "mk_158",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-farmers-carry",
+    "moveKitId": "159",
+    "exerciseId": "farmers_carry",
+    "status": "base-match"
+  },
+  {
+    "slug": "kettlebell-floor-press",
+    "moveKitId": "683",
+    "exerciseId": "mk_683",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-front-raise",
+    "moveKitId": "160",
+    "exerciseId": "mk_160",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-goblet-curl",
+    "moveKitId": "161",
+    "exerciseId": "mk_161",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-goblet-squat",
+    "moveKitId": "298",
+    "exerciseId": "mk_298",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-gorilla-row",
+    "moveKitId": "162",
+    "exerciseId": "mk_162",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-halo",
+    "moveKitId": "489",
+    "exerciseId": "mk_489",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-hip-thrust",
+    "moveKitId": "163",
+    "exerciseId": "mk_163",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-incline-bench-press",
+    "moveKitId": "164",
+    "exerciseId": "mk_164",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-push-press",
+    "moveKitId": "165",
+    "exerciseId": "mk_165",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-renegade-rows",
+    "moveKitId": "490",
+    "exerciseId": "mk_490",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-romanian-deadlift",
+    "moveKitId": "166",
+    "exerciseId": "mk_166",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-row",
+    "moveKitId": "167",
+    "exerciseId": "mk_167",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-row-single",
+    "moveKitId": "168",
+    "exerciseId": "mk_168",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-seated-overhead-press",
+    "moveKitId": "169",
+    "exerciseId": "mk_169",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-shrug",
+    "moveKitId": "170",
+    "exerciseId": "mk_170",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-single-arm-row",
+    "moveKitId": "171",
+    "exerciseId": "mk_171",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-spinal-jefferson-curl",
+    "moveKitId": "172",
+    "exerciseId": "mk_172",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-suitcase-carry",
+    "moveKitId": "491",
+    "exerciseId": "mk_491",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-sumo-deadlift",
+    "moveKitId": "173",
+    "exerciseId": "wger_1612",
+    "status": "base-match"
+  },
+  {
+    "slug": "kettlebell-swing",
+    "moveKitId": "174",
+    "exerciseId": "wger_960",
+    "status": "base-match"
+  },
+  {
+    "slug": "kettlebell-thruster",
+    "moveKitId": "175",
+    "exerciseId": "mk_175",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-turkish-get-up",
+    "moveKitId": "299",
+    "exerciseId": "mk_299",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-walking-lunges",
+    "moveKitId": "492",
+    "exerciseId": "mk_492",
+    "status": "experimental"
+  },
+  {
+    "slug": "kettlebell-windmill",
+    "moveKitId": "176",
+    "exerciseId": "mk_176",
+    "status": "experimental"
+  },
+  {
+    "slug": "kickstand-dumbbell-romanian-deadlift",
+    "moveKitId": "300",
+    "exerciseId": "mk_300",
+    "status": "experimental"
+  },
+  {
+    "slug": "knee-flexion-extension-range-of-motion",
+    "moveKitId": "612",
+    "exerciseId": "mk_612",
+    "status": "experimental"
+  },
+  {
+    "slug": "knee-to-wall-ankle-dorsiflexion-test",
+    "moveKitId": "684",
+    "exerciseId": "mk_684",
+    "status": "experimental"
+  },
+  {
+    "slug": "kneeling-cable-crunch",
+    "moveKitId": "301",
+    "exerciseId": "mk_301",
+    "status": "experimental"
+  },
+  {
+    "slug": "l-sit-hold-parallel-bars",
+    "moveKitId": "685",
+    "exerciseId": "mk_685",
+    "status": "experimental"
+  },
+  {
+    "slug": "l-sit-pull-up",
+    "moveKitId": "686",
+    "exerciseId": "mk_686",
+    "status": "experimental"
+  },
+  {
+    "slug": "landmine-press",
+    "moveKitId": "302",
+    "exerciseId": "mk_302",
+    "status": "experimental"
+  },
+  {
+    "slug": "landmine-t-bar-rows",
+    "moveKitId": "177",
+    "exerciseId": "mk_177",
+    "status": "experimental"
+  },
+  {
+    "slug": "lat-pulldown",
+    "moveKitId": "303",
+    "exerciseId": "mk_303",
+    "status": "experimental"
+  },
+  {
+    "slug": "lateral-raise-to-front-raise",
+    "moveKitId": "493",
+    "exerciseId": "mk_493",
+    "status": "experimental"
+  },
+  {
+    "slug": "leaning-cable-lateral-raise",
+    "moveKitId": "304",
+    "exerciseId": "mk_304",
+    "status": "experimental"
+  },
+  {
+    "slug": "leaning-single-arm-dumbbell-lateral-raise",
+    "moveKitId": "494",
+    "exerciseId": "mk_494",
+    "status": "experimental"
+  },
+  {
+    "slug": "leg-press-calf-raise",
+    "moveKitId": "581",
+    "exerciseId": "mk_581",
+    "status": "experimental"
+  },
+  {
+    "slug": "leg-swings",
+    "moveKitId": "587",
+    "exerciseId": "mk_587",
+    "status": "experimental"
+  },
+  {
+    "slug": "leg-swings-front-to-back",
+    "moveKitId": "495",
+    "exerciseId": "mk_495",
+    "status": "experimental"
+  },
+  {
+    "slug": "lever-incline-single-arm-chest-press",
+    "moveKitId": "613",
+    "exerciseId": "mk_613",
+    "status": "experimental"
+  },
+  {
+    "slug": "lever-lateral-wide-pulldown",
+    "moveKitId": "496",
+    "exerciseId": "mk_496",
+    "status": "experimental"
+  },
+  {
+    "slug": "lever-lying-chest-press-plate-loaded",
+    "moveKitId": "614",
+    "exerciseId": "mk_614",
+    "status": "experimental"
+  },
+  {
+    "slug": "lever-romanian-deadlift-plate-loaded",
+    "moveKitId": "615",
+    "exerciseId": "mk_615",
+    "status": "experimental"
+  },
+  {
+    "slug": "loaded-wrist-extensor-eccentric",
+    "moveKitId": "497",
+    "exerciseId": "mk_497",
+    "status": "experimental"
+  },
+  {
+    "slug": "loaded-wrist-flexor-eccentric",
+    "moveKitId": "498",
+    "exerciseId": "mk_498",
+    "status": "experimental"
+  },
+  {
+    "slug": "long-run",
+    "moveKitId": "305",
+    "exerciseId": "mk_305",
+    "status": "experimental"
+  },
+  {
+    "slug": "lunge-sprint",
+    "moveKitId": "499",
+    "exerciseId": "mk_499",
+    "status": "experimental"
+  },
+  {
+    "slug": "lunge-walking",
+    "moveKitId": "205",
+    "exerciseId": "mk_205",
+    "status": "experimental"
+  },
+  {
+    "slug": "lying-cambered-barbell-row",
+    "moveKitId": "500",
+    "exerciseId": "mk_500",
+    "status": "experimental"
+  },
+  {
+    "slug": "lying-leg-curl",
+    "moveKitId": "306",
+    "exerciseId": "mk_306",
+    "status": "experimental"
+  },
+  {
+    "slug": "lying-single-arm-lateral-raise",
+    "moveKitId": "501",
+    "exerciseId": "mk_501",
+    "status": "experimental"
+  },
+  {
+    "slug": "lying-straight-leg-raise",
+    "moveKitId": "687",
+    "exerciseId": "mk_687",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-45-degree-back-extension",
+    "moveKitId": "178",
+    "exerciseId": "wger_301",
+    "status": "base-match"
+  },
+  {
+    "slug": "machine-45-degree-single-leg-press",
+    "moveKitId": "616",
+    "exerciseId": "mk_616",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-assisted-pull-up",
+    "moveKitId": "307",
+    "exerciseId": "mk_307",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-back-extension",
+    "moveKitId": "502",
+    "exerciseId": "mk_502",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-cable-v-bar-push-downs",
+    "moveKitId": "179",
+    "exerciseId": "mk_179",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-chest-press",
+    "moveKitId": "180",
+    "exerciseId": "mk_180",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-crunch",
+    "moveKitId": "181",
+    "exerciseId": "mk_181",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-dips",
+    "moveKitId": "182",
+    "exerciseId": "mk_182",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-face-pulls",
+    "moveKitId": "72",
+    "exerciseId": "mk_72",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-front-military-press",
+    "moveKitId": "187",
+    "exerciseId": "mk_187",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-goblet-sissy-squat",
+    "moveKitId": "503",
+    "exerciseId": "mk_503",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-hack-squat",
+    "moveKitId": "308",
+    "exerciseId": "mk_308",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-hip-abduction",
+    "moveKitId": "309",
+    "exerciseId": "mk_309",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-hip-adduction",
+    "moveKitId": "310",
+    "exerciseId": "mk_310",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-hip-thrust",
+    "moveKitId": "311",
+    "exerciseId": "mk_311",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-horizontal-leg-press",
+    "moveKitId": "312",
+    "exerciseId": "mk_312",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-lat-pullover",
+    "moveKitId": "313",
+    "exerciseId": "mk_313",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-lateral-raise",
+    "moveKitId": "314",
+    "exerciseId": "mk_314",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-leg-extension",
+    "moveKitId": "183",
+    "exerciseId": "mk_183",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-leg-press",
+    "moveKitId": "184",
+    "exerciseId": "mk_184",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-neutral-row",
+    "moveKitId": "185",
+    "exerciseId": "mk_185",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-pec-fly",
+    "moveKitId": "186",
+    "exerciseId": "mk_186",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-plate-loaded-leg-extension",
+    "moveKitId": "188",
+    "exerciseId": "mk_188",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-plate-loaded-t-bar-row",
+    "moveKitId": "189",
+    "exerciseId": "mk_189",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-preacher-curl",
+    "moveKitId": "315",
+    "exerciseId": "mk_315",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-pulldown",
+    "moveKitId": "190",
+    "exerciseId": "mk_190",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-seated-cable-row",
+    "moveKitId": "191",
+    "exerciseId": "mk_191",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-seated-calf-raises",
+    "moveKitId": "617",
+    "exerciseId": "mk_617",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-tricep-extension",
+    "moveKitId": "316",
+    "exerciseId": "mk_316",
+    "status": "experimental"
+  },
+  {
+    "slug": "machine-underhand-row",
+    "moveKitId": "192",
+    "exerciseId": "mk_192",
+    "status": "experimental"
+  },
+  {
+    "slug": "man-maker",
+    "moveKitId": "317",
+    "exerciseId": "mk_317",
+    "status": "experimental"
+  },
+  {
+    "slug": "meadows-row",
+    "moveKitId": "318",
+    "exerciseId": "mk_318",
+    "status": "experimental"
+  },
+  {
+    "slug": "medicine-ball-throw",
+    "moveKitId": "572",
+    "exerciseId": "mk_572",
+    "status": "experimental"
+  },
+  {
+    "slug": "mountain-climber",
+    "moveKitId": "193",
+    "exerciseId": "mk_193",
+    "status": "experimental"
+  },
+  {
+    "slug": "muscle-up",
+    "moveKitId": "504",
+    "exerciseId": "mk_504",
+    "status": "experimental"
+  },
+  {
+    "slug": "narrow-pulldown",
+    "moveKitId": "194",
+    "exerciseId": "mk_194",
+    "status": "experimental"
+  },
+  {
+    "slug": "neck-curl",
+    "moveKitId": "319",
+    "exerciseId": "mk_319",
+    "status": "experimental"
+  },
+  {
+    "slug": "neck-extension",
+    "moveKitId": "320",
+    "exerciseId": "mk_320",
+    "status": "experimental"
+  },
+  {
+    "slug": "neutral-grip-dumbbell-bench-press",
+    "moveKitId": "321",
+    "exerciseId": "mk_321",
+    "status": "experimental"
+  },
+  {
+    "slug": "neutral-grip-lat-pulldown",
+    "moveKitId": "322",
+    "exerciseId": "mk_322",
+    "status": "experimental"
+  },
+  {
+    "slug": "neutral-grip-pull-up",
+    "moveKitId": "323",
+    "exerciseId": "mk_323",
+    "status": "experimental"
+  },
+  {
+    "slug": "nordic-hamstring-curl",
+    "moveKitId": "324",
+    "exerciseId": "mk_324",
+    "status": "experimental"
+  },
+  {
+    "slug": "open-book-rotation",
+    "moveKitId": "505",
+    "exerciseId": "mk_505",
+    "status": "experimental"
+  },
+  {
+    "slug": "open-book-rotations",
+    "moveKitId": "506",
+    "exerciseId": "mk_506",
+    "status": "experimental"
+  },
+  {
+    "slug": "overhead-hold-with-load",
+    "moveKitId": "618",
+    "exerciseId": "mk_618",
+    "status": "experimental"
+  },
+  {
+    "slug": "pallof-press",
+    "moveKitId": "325",
+    "exerciseId": "mk_325",
+    "status": "experimental"
+  },
+  {
+    "slug": "parallel-bar-support-hold",
+    "moveKitId": "619",
+    "exerciseId": "mk_619",
+    "status": "experimental"
+  },
+  {
+    "slug": "parralel-bar-dips",
+    "moveKitId": "195",
+    "exerciseId": "mk_195",
+    "status": "experimental"
+  },
+  {
+    "slug": "pause-squat",
+    "moveKitId": "326",
+    "exerciseId": "mk_326",
+    "status": "experimental"
+  },
+  {
+    "slug": "pendlay-row",
+    "moveKitId": "327",
+    "exerciseId": "mk_327",
+    "status": "experimental"
+  },
+  {
+    "slug": "pendulum-squat-v-squat",
+    "moveKitId": "328",
+    "exerciseId": "mk_328",
+    "status": "experimental"
+  },
+  {
+    "slug": "pike-push-up",
+    "moveKitId": "507",
+    "exerciseId": "mk_507",
+    "status": "experimental"
+  },
+  {
+    "slug": "pilates-mermaid",
+    "moveKitId": "688",
+    "exerciseId": "mk_688",
+    "status": "experimental"
+  },
+  {
+    "slug": "pistol-squat",
+    "moveKitId": "573",
+    "exerciseId": "mk_573",
+    "status": "experimental"
+  },
+  {
+    "slug": "plate-forward-lunge",
+    "moveKitId": "196",
+    "exerciseId": "mk_196",
+    "status": "experimental"
+  },
+  {
+    "slug": "plate-front-raise",
+    "moveKitId": "329",
+    "exerciseId": "mk_329",
+    "status": "experimental"
+  },
+  {
+    "slug": "plate-pinch",
+    "moveKitId": "330",
+    "exerciseId": "mk_330",
+    "status": "experimental"
+  },
+  {
+    "slug": "plyometric-kettlebell-push-up",
+    "moveKitId": "508",
+    "exerciseId": "mk_508",
+    "status": "experimental"
+  },
+  {
+    "slug": "plyometric-push-up-test",
+    "moveKitId": "620",
+    "exerciseId": "mk_620",
+    "status": "experimental"
+  },
+  {
+    "slug": "pogo-hops",
+    "moveKitId": "509",
+    "exerciseId": "mk_509",
+    "status": "experimental"
+  },
+  {
+    "slug": "power-clean",
+    "moveKitId": "331",
+    "exerciseId": "mk_331",
+    "status": "experimental"
+  },
+  {
+    "slug": "press-sit-up",
+    "moveKitId": "510",
+    "exerciseId": "mk_510",
+    "status": "experimental"
+  },
+  {
+    "slug": "prone-lateral-raises",
+    "moveKitId": "511",
+    "exerciseId": "mk_511",
+    "status": "experimental"
+  },
+  {
+    "slug": "prone-press-up-spinal-extension",
+    "moveKitId": "621",
+    "exerciseId": "mk_621",
+    "status": "experimental"
+  },
+  {
+    "slug": "prone-y-t-raises",
+    "moveKitId": "512",
+    "exerciseId": "mk_512",
+    "status": "experimental"
+  },
+  {
+    "slug": "prying-goblet-squat",
+    "moveKitId": "513",
+    "exerciseId": "mk_513",
+    "status": "experimental"
+  },
+  {
+    "slug": "pull-ups",
+    "moveKitId": "197",
+    "exerciseId": "mk_197",
+    "status": "experimental"
+  },
+  {
+    "slug": "push-jerk",
+    "moveKitId": "332",
+    "exerciseId": "mk_332",
+    "status": "experimental"
+  },
+  {
+    "slug": "push-up",
+    "moveKitId": "198",
+    "exerciseId": "push_up",
+    "status": "base-match"
+  },
+  {
+    "slug": "push-up-plus",
+    "moveKitId": "622",
+    "exerciseId": "mk_622",
+    "status": "experimental"
+  },
+  {
+    "slug": "quadruped-bent-knee-hip-extension",
+    "moveKitId": "623",
+    "exerciseId": "mk_623",
+    "status": "experimental"
+  },
+  {
+    "slug": "quadruped-thoracic-rotation",
+    "moveKitId": "514",
+    "exerciseId": "mk_514",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-crunch",
+    "moveKitId": "515",
+    "exerciseId": "mk_515",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-grip-barbell-bench-press",
+    "moveKitId": "333",
+    "exerciseId": "mk_333",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-grip-barbell-curl",
+    "moveKitId": "334",
+    "exerciseId": "mk_334",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-grip-incline-push-up",
+    "moveKitId": "516",
+    "exerciseId": "mk_516",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-grip-tricep-pushdown",
+    "moveKitId": "335",
+    "exerciseId": "mk_335",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-hack-squat",
+    "moveKitId": "336",
+    "exerciseId": "mk_336",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-hyperextension",
+    "moveKitId": "337",
+    "exerciseId": "mk_337",
+    "status": "experimental"
+  },
+  {
+    "slug": "reverse-pec-deck",
+    "moveKitId": "338",
+    "exerciseId": "mk_338",
+    "status": "experimental"
+  },
+  {
+    "slug": "rkc-plank",
+    "moveKitId": "517",
+    "exerciseId": "mk_517",
+    "status": "experimental"
+  },
+  {
+    "slug": "roman-chair-45-degree-side-bend",
+    "moveKitId": "624",
+    "exerciseId": "mk_624",
+    "status": "experimental"
+  },
+  {
+    "slug": "romanian-deadlift-hamstring-sweeps",
+    "moveKitId": "339",
+    "exerciseId": "mk_339",
+    "status": "experimental"
+  },
+  {
+    "slug": "rowing-intervals",
+    "moveKitId": "340",
+    "exerciseId": "mk_340",
+    "status": "experimental"
+  },
+  {
+    "slug": "rowing-machine-steady-state",
+    "moveKitId": "341",
+    "exerciseId": "rowing",
+    "status": "base-match"
+  },
+  {
+    "slug": "rowing-sprint",
+    "moveKitId": "342",
+    "exerciseId": "mk_342",
+    "status": "experimental"
+  },
+  {
+    "slug": "running-cooldown",
+    "moveKitId": "343",
+    "exerciseId": "mk_343",
+    "status": "experimental"
+  },
+  {
+    "slug": "running-intervals",
+    "moveKitId": "344",
+    "exerciseId": "mk_344",
+    "status": "experimental"
+  },
+  {
+    "slug": "scapular-pull-up",
+    "moveKitId": "518",
+    "exerciseId": "mk_518",
+    "status": "experimental"
+  },
+  {
+    "slug": "seal-row",
+    "moveKitId": "345",
+    "exerciseId": "mk_345",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-ankle-circles",
+    "moveKitId": "574",
+    "exerciseId": "wger_1864",
+    "status": "base-match"
+  },
+  {
+    "slug": "seated-barbell-military-press",
+    "moveKitId": "519",
+    "exerciseId": "wger_566",
+    "status": "base-match"
+  },
+  {
+    "slug": "seated-calf-raise",
+    "moveKitId": "346",
+    "exerciseId": "mk_346",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-chin-tuck-neck-retraction",
+    "moveKitId": "520",
+    "exerciseId": "mk_520",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-dumbbell-curl",
+    "moveKitId": "347",
+    "exerciseId": "mk_347",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-hip-rotation-range-test",
+    "moveKitId": "689",
+    "exerciseId": "mk_689",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-lateral-neck-flexion-hold",
+    "moveKitId": "521",
+    "exerciseId": "mk_521",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-leg-curl",
+    "moveKitId": "348",
+    "exerciseId": "mk_348",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-pelvic-tilt-anterior-posterior",
+    "moveKitId": "522",
+    "exerciseId": "mk_522",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-shoulder-rolls-scapular-retraction",
+    "moveKitId": "523",
+    "exerciseId": "mk_523",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-thoracic-extension-chest-opener",
+    "moveKitId": "524",
+    "exerciseId": "mk_524",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-wrist-extensor-stretch",
+    "moveKitId": "588",
+    "exerciseId": "mk_588",
+    "status": "experimental"
+  },
+  {
+    "slug": "seated-wrist-flexor-stretch",
+    "moveKitId": "525",
+    "exerciseId": "mk_525",
+    "status": "experimental"
+  },
+  {
+    "slug": "selectorized-overhead-press-machine",
+    "moveKitId": "526",
+    "exerciseId": "mk_526",
+    "status": "experimental"
+  },
+  {
+    "slug": "selectorized-torso-rotation-machine",
+    "moveKitId": "527",
+    "exerciseId": "mk_527",
+    "status": "experimental"
+  },
+  {
+    "slug": "shadow-boxing",
+    "moveKitId": "349",
+    "exerciseId": "mk_349",
+    "status": "experimental"
+  },
+  {
+    "slug": "side-plank-lateral-raise",
+    "moveKitId": "528",
+    "exerciseId": "mk_528",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-cable-fly",
+    "moveKitId": "350",
+    "exerciseId": "mk_350",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-dumbbell-bench-press",
+    "moveKitId": "529",
+    "exerciseId": "mk_529",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-dumbbell-overhead-press",
+    "moveKitId": "351",
+    "exerciseId": "mk_351",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-dumbbell-snatch",
+    "moveKitId": "690",
+    "exerciseId": "mk_690",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-incline-lateral-raise",
+    "moveKitId": "530",
+    "exerciseId": "mk_530",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-kettlebell-military-press-to-side",
+    "moveKitId": "531",
+    "exerciseId": "mk_531",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-landmine-press",
+    "moveKitId": "352",
+    "exerciseId": "mk_352",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-landmine-row",
+    "moveKitId": "532",
+    "exerciseId": "mk_532",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-lat-pulldown",
+    "moveKitId": "353",
+    "exerciseId": "mk_353",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-overhead-cable-extension",
+    "moveKitId": "354",
+    "exerciseId": "mk_354",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-arm-tricep-extension",
+    "moveKitId": "355",
+    "exerciseId": "mk_355",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-back-extension",
+    "moveKitId": "356",
+    "exerciseId": "mk_356",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-balance",
+    "moveKitId": "533",
+    "exerciseId": "mk_533",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-balance-reach",
+    "moveKitId": "534",
+    "exerciseId": "mk_534",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-barbell-squat",
+    "moveKitId": "575",
+    "exerciseId": "mk_575",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-bound",
+    "moveKitId": "535",
+    "exerciseId": "mk_535",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-dumbbell-romanian-deadlift",
+    "moveKitId": "357",
+    "exerciseId": "mk_357",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-glute-bridge",
+    "moveKitId": "358",
+    "exerciseId": "single_leg_bridge",
+    "status": "base-match"
+  },
+  {
+    "slug": "single-leg-hip-thrust",
+    "moveKitId": "359",
+    "exerciseId": "mk_359",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-hop",
+    "moveKitId": "536",
+    "exerciseId": "mk_536",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-kettlebell-romanian-deadlift-deficit",
+    "moveKitId": "360",
+    "exerciseId": "mk_360",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-press",
+    "moveKitId": "361",
+    "exerciseId": "mk_361",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-standing-calf-raise",
+    "moveKitId": "362",
+    "exerciseId": "mk_362",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-leg-step-down",
+    "moveKitId": "363",
+    "exerciseId": "mk_363",
+    "status": "experimental"
+  },
+  {
+    "slug": "single-legged-romanian-deadlifts",
+    "moveKitId": "199",
+    "exerciseId": "mk_199",
+    "status": "experimental"
+  },
+  {
+    "slug": "sissy-squat",
+    "moveKitId": "364",
+    "exerciseId": "mk_364",
+    "status": "experimental"
+  },
+  {
+    "slug": "sit-up",
+    "moveKitId": "576",
+    "exerciseId": "mk_576",
+    "status": "experimental"
+  },
+  {
+    "slug": "skater-bound",
+    "moveKitId": "537",
+    "exerciseId": "wger_1325",
+    "status": "base-match"
+  },
+  {
+    "slug": "ski-erg",
+    "moveKitId": "365",
+    "exerciseId": "ski_erg",
+    "status": "base-match"
+  },
+  {
+    "slug": "sled-pull",
+    "moveKitId": "366",
+    "exerciseId": "sled_pull",
+    "status": "base-match"
+  },
+  {
+    "slug": "sled-push",
+    "moveKitId": "367",
+    "exerciseId": "sled_push",
+    "status": "base-match"
+  },
+  {
+    "slug": "slider-adductor-slide",
+    "moveKitId": "625",
+    "exerciseId": "mk_625",
+    "status": "experimental"
+  },
+  {
+    "slug": "slider-leg-curl",
+    "moveKitId": "538",
+    "exerciseId": "mk_538",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-bench-press",
+    "moveKitId": "368",
+    "exerciseId": "mk_368",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-bent-over-row",
+    "moveKitId": "369",
+    "exerciseId": "mk_369",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-bulgarian-split-squat",
+    "moveKitId": "626",
+    "exerciseId": "mk_626",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-calf-raise",
+    "moveKitId": "370",
+    "exerciseId": "mk_370",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-close-grip-bench-press",
+    "moveKitId": "200",
+    "exerciseId": "mk_200",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-decline-bench-press",
+    "moveKitId": "539",
+    "exerciseId": "mk_539",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-front-squat",
+    "moveKitId": "371",
+    "exerciseId": "mk_371",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-incline-bench-press",
+    "moveKitId": "201",
+    "exerciseId": "mk_201",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-overhead-press",
+    "moveKitId": "540",
+    "exerciseId": "mk_540",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-seated-overhead-press",
+    "moveKitId": "372",
+    "exerciseId": "mk_372",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-single-arm-shoulder-press-seated-side-on",
+    "moveKitId": "627",
+    "exerciseId": "mk_627",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-squat",
+    "moveKitId": "373",
+    "exerciseId": "mk_373",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-standing-shrugs",
+    "moveKitId": "202",
+    "exerciseId": "mk_202",
+    "status": "experimental"
+  },
+  {
+    "slug": "smith-machine-sumo-romanian-deadlift",
+    "moveKitId": "203",
+    "exerciseId": "mk_203",
+    "status": "experimental"
+  },
+  {
+    "slug": "snap-down-landing",
+    "moveKitId": "541",
+    "exerciseId": "mk_541",
+    "status": "experimental"
+  },
+  {
+    "slug": "snatch-grip-deadlift",
+    "moveKitId": "374",
+    "exerciseId": "mk_374",
+    "status": "experimental"
+  },
+  {
+    "slug": "snatch-grip-high-pull",
+    "moveKitId": "375",
+    "exerciseId": "mk_375",
+    "status": "experimental"
+  },
+  {
+    "slug": "snatch-pull",
+    "moveKitId": "376",
+    "exerciseId": "mk_376",
+    "status": "experimental"
+  },
+  {
+    "slug": "spider-curl",
+    "moveKitId": "377",
+    "exerciseId": "mk_377",
+    "status": "experimental"
+  },
+  {
+    "slug": "spiderman-stretch",
+    "moveKitId": "542",
+    "exerciseId": "mk_542",
+    "status": "experimental"
+  },
+  {
+    "slug": "split-jerk",
+    "moveKitId": "378",
+    "exerciseId": "mk_378",
+    "status": "experimental"
+  },
+  {
+    "slug": "split-squat-isometric-hold",
+    "moveKitId": "379",
+    "exerciseId": "mk_379",
+    "status": "experimental"
+  },
+  {
+    "slug": "squat-thrusts",
+    "moveKitId": "543",
+    "exerciseId": "mk_543",
+    "status": "experimental"
+  },
+  {
+    "slug": "squat-to-calf-raise",
+    "moveKitId": "628",
+    "exerciseId": "mk_628",
+    "status": "experimental"
+  },
+  {
+    "slug": "stability-ball-feet-elevated-push-up",
+    "moveKitId": "691",
+    "exerciseId": "mk_691",
+    "status": "experimental"
+  },
+  {
+    "slug": "stability-ball-leg-curl",
+    "moveKitId": "380",
+    "exerciseId": "mk_380",
+    "status": "experimental"
+  },
+  {
+    "slug": "stair-climber",
+    "moveKitId": "381",
+    "exerciseId": "mk_381",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-alternating-dumbbell-overhead-press",
+    "moveKitId": "544",
+    "exerciseId": "mk_544",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-cable-chop",
+    "moveKitId": "692",
+    "exerciseId": "mk_692",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-cable-hip-abduction",
+    "moveKitId": "382",
+    "exerciseId": "mk_382",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-calf-raise-machine",
+    "moveKitId": "383",
+    "exerciseId": "mk_383",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-calf-raise-machine-shrug",
+    "moveKitId": "629",
+    "exerciseId": "mk_629",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-dumbbell-overhead-press",
+    "moveKitId": "545",
+    "exerciseId": "shoulder_press",
+    "status": "base-match"
+  },
+  {
+    "slug": "standing-neutral-grip-dumbbell-overhead-press",
+    "moveKitId": "546",
+    "exerciseId": "mk_546",
+    "status": "experimental"
+  },
+  {
+    "slug": "standing-wall-shoulder-opening-stretch",
+    "moveKitId": "547",
+    "exerciseId": "mk_547",
+    "status": "experimental"
+  },
+  {
+    "slug": "steady-state-ride",
+    "moveKitId": "384",
+    "exerciseId": "mk_384",
+    "status": "experimental"
+  },
+  {
+    "slug": "step-down-to-balance",
+    "moveKitId": "548",
+    "exerciseId": "mk_548",
+    "status": "experimental"
+  },
+  {
+    "slug": "step-up",
+    "moveKitId": "693",
+    "exerciseId": "step_up",
+    "status": "base-match"
+  },
+  {
+    "slug": "straight-arm-lat-pulldown",
+    "moveKitId": "385",
+    "exerciseId": "mk_385",
+    "status": "experimental"
+  },
+  {
+    "slug": "straight-arm-rope-pulldown-light",
+    "moveKitId": "549",
+    "exerciseId": "mk_549",
+    "status": "experimental"
+  },
+  {
+    "slug": "straight-bar-bench-mid-row",
+    "moveKitId": "550",
+    "exerciseId": "mk_550",
+    "status": "experimental"
+  },
+  {
+    "slug": "sumo-deadlift",
+    "moveKitId": "582",
+    "exerciseId": "mk_582",
+    "status": "experimental"
+  },
+  {
+    "slug": "supermans",
+    "moveKitId": "204",
+    "exerciseId": "mk_204",
+    "status": "experimental"
+  },
+  {
+    "slug": "supine-overhead-shoulder-flexion-test",
+    "moveKitId": "694",
+    "exerciseId": "mk_694",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-assisted-hip-hinge",
+    "moveKitId": "631",
+    "exerciseId": "mk_631",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-assisted-jump-squat",
+    "moveKitId": "632",
+    "exerciseId": "mk_632",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-assisted-lateral-lunge",
+    "moveKitId": "633",
+    "exerciseId": "mk_633",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-assisted-reverse-lunge",
+    "moveKitId": "634",
+    "exerciseId": "mk_634",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-assisted-single-leg-hinge",
+    "moveKitId": "635",
+    "exerciseId": "mk_635",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-assisted-single-leg-squat",
+    "moveKitId": "636",
+    "exerciseId": "mk_636",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-atomic-push-up",
+    "moveKitId": "637",
+    "exerciseId": "mk_637",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-biceps-curl",
+    "moveKitId": "638",
+    "exerciseId": "mk_638",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-body-saw",
+    "moveKitId": "639",
+    "exerciseId": "mk_639",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-burpee",
+    "moveKitId": "669",
+    "exerciseId": "mk_669",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-chest-fly",
+    "moveKitId": "640",
+    "exerciseId": "mk_640",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-chest-press",
+    "moveKitId": "641",
+    "exerciseId": "mk_641",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-chest-stretch",
+    "moveKitId": "642",
+    "exerciseId": "mk_642",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-clock-press",
+    "moveKitId": "643",
+    "exerciseId": "mk_643",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-crossing-balance-lunge",
+    "moveKitId": "644",
+    "exerciseId": "mk_644",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-face-pull",
+    "moveKitId": "645",
+    "exerciseId": "mk_645",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-feet-elevated-push-up",
+    "moveKitId": "646",
+    "exerciseId": "mk_646",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-half-kneeling-hip-flexor-stretch",
+    "moveKitId": "647",
+    "exerciseId": "mk_647",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-hamstring-curl",
+    "moveKitId": "648",
+    "exerciseId": "mk_648",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-hamstring-stretch",
+    "moveKitId": "649",
+    "exerciseId": "mk_649",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-high-plank",
+    "moveKitId": "670",
+    "exerciseId": "mk_670",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-hip-press",
+    "moveKitId": "671",
+    "exerciseId": "mk_671",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-i-raise",
+    "moveKitId": "650",
+    "exerciseId": "mk_650",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-inverted-biceps-curl",
+    "moveKitId": "651",
+    "exerciseId": "mk_651",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-inverted-row",
+    "moveKitId": "652",
+    "exerciseId": "mk_652",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-inverted-shoulder-press",
+    "moveKitId": "653",
+    "exerciseId": "mk_653",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-knee-tuck",
+    "moveKitId": "672",
+    "exerciseId": "mk_672",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-kneeling-rollout",
+    "moveKitId": "654",
+    "exerciseId": "mk_654",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-kneeling-triceps-extension",
+    "moveKitId": "655",
+    "exerciseId": "mk_655",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-lunge",
+    "moveKitId": "673",
+    "exerciseId": "mk_673",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-mountain-climber",
+    "moveKitId": "674",
+    "exerciseId": "mk_674",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-pike",
+    "moveKitId": "656",
+    "exerciseId": "mk_656",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-power-pull",
+    "moveKitId": "657",
+    "exerciseId": "mk_657",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-resisted-rotation",
+    "moveKitId": "658",
+    "exerciseId": "mk_658",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-reverse-biceps-curl",
+    "moveKitId": "659",
+    "exerciseId": "mk_659",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-row",
+    "moveKitId": "555",
+    "exerciseId": "mk_555",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-shoulder-scarecrow",
+    "moveKitId": "660",
+    "exerciseId": "mk_660",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-side-plank",
+    "moveKitId": "675",
+    "exerciseId": "mk_675",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-single-arm-biceps-curl",
+    "moveKitId": "661",
+    "exerciseId": "mk_661",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-single-arm-chest-press",
+    "moveKitId": "662",
+    "exerciseId": "mk_662",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-single-arm-row",
+    "moveKitId": "663",
+    "exerciseId": "mk_663",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-single-leg-chest-press",
+    "moveKitId": "664",
+    "exerciseId": "mk_664",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-split-fly",
+    "moveKitId": "665",
+    "exerciseId": "mk_665",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-sprinter-start",
+    "moveKitId": "666",
+    "exerciseId": "mk_666",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-squat",
+    "moveKitId": "556",
+    "exerciseId": "mk_556",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-squat-row",
+    "moveKitId": "667",
+    "exerciseId": "mk_667",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-standing-triceps-extension",
+    "moveKitId": "668",
+    "exerciseId": "mk_668",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-t-fly",
+    "moveKitId": "676",
+    "exerciseId": "mk_676",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-w-fly",
+    "moveKitId": "677",
+    "exerciseId": "mk_677",
+    "status": "experimental"
+  },
+  {
+    "slug": "suspension-y-raise",
+    "moveKitId": "678",
+    "exerciseId": "mk_678",
+    "status": "experimental"
+  },
+  {
+    "slug": "swim-kick-drill",
+    "moveKitId": "386",
+    "exerciseId": "mk_386",
+    "status": "experimental"
+  },
+  {
+    "slug": "swim-pull-drill",
+    "moveKitId": "387",
+    "exerciseId": "mk_387",
+    "status": "experimental"
+  },
+  {
+    "slug": "swim-sprint-intervals",
+    "moveKitId": "388",
+    "exerciseId": "mk_388",
+    "status": "experimental"
+  },
+  {
+    "slug": "tate-press",
+    "moveKitId": "389",
+    "exerciseId": "mk_389",
+    "status": "experimental"
+  },
+  {
+    "slug": "tempo-run",
+    "moveKitId": "390",
+    "exerciseId": "mk_390",
+    "status": "experimental"
+  },
+  {
+    "slug": "thomas-test-hip-extension",
+    "moveKitId": "695",
+    "exerciseId": "mk_695",
+    "status": "experimental"
+  },
+  {
+    "slug": "thoracic-extension-over-foam-roller",
+    "moveKitId": "551",
+    "exerciseId": "mk_551",
+    "status": "experimental"
+  },
+  {
+    "slug": "tibialis-raise",
+    "moveKitId": "391",
+    "exerciseId": "mk_391",
+    "status": "experimental"
+  },
+  {
+    "slug": "timed-side-hop-test",
+    "moveKitId": "630",
+    "exerciseId": "mk_630",
+    "status": "experimental"
+  },
+  {
+    "slug": "toes-to-bar",
+    "moveKitId": "392",
+    "exerciseId": "mk_392",
+    "status": "experimental"
+  },
+  {
+    "slug": "towel-doorframe-row",
+    "moveKitId": "552",
+    "exerciseId": "mk_552",
+    "status": "experimental"
+  },
+  {
+    "slug": "towel-hang",
+    "moveKitId": "696",
+    "exerciseId": "mk_696",
+    "status": "experimental"
+  },
+  {
+    "slug": "towel-isometric-curls",
+    "moveKitId": "553",
+    "exerciseId": "mk_553",
+    "status": "experimental"
+  },
+  {
+    "slug": "towel-slide-leg-curl",
+    "moveKitId": "393",
+    "exerciseId": "mk_393",
+    "status": "experimental"
+  },
+  {
+    "slug": "trail-run",
+    "moveKitId": "394",
+    "exerciseId": "mk_394",
+    "status": "experimental"
+  },
+  {
+    "slug": "trap-bar-carry",
+    "moveKitId": "554",
+    "exerciseId": "mk_554",
+    "status": "experimental"
+  },
+  {
+    "slug": "trap-bar-deadlift",
+    "moveKitId": "395",
+    "exerciseId": "mk_395",
+    "status": "experimental"
+  },
+  {
+    "slug": "trap-bar-shrug",
+    "moveKitId": "396",
+    "exerciseId": "mk_396",
+    "status": "experimental"
+  },
+  {
+    "slug": "treadmill-run",
+    "moveKitId": "397",
+    "exerciseId": "mk_397",
+    "status": "experimental"
+  },
+  {
+    "slug": "tuck-jump",
+    "moveKitId": "557",
+    "exerciseId": "mk_557",
+    "status": "experimental"
+  },
+  {
+    "slug": "turkish-get-up",
+    "moveKitId": "577",
+    "exerciseId": "mk_577",
+    "status": "experimental"
+  },
+  {
+    "slug": "two-arm-kettlebell-military-press",
+    "moveKitId": "558",
+    "exerciseId": "mk_558",
+    "status": "experimental"
+  },
+  {
+    "slug": "underhand-barbell-row",
+    "moveKitId": "398",
+    "exerciseId": "mk_398",
+    "status": "experimental"
+  },
+  {
+    "slug": "v-up",
+    "moveKitId": "399",
+    "exerciseId": "mk_399",
+    "status": "experimental"
+  },
+  {
+    "slug": "versaclimber",
+    "moveKitId": "400",
+    "exerciseId": "mk_400",
+    "status": "experimental"
+  },
+  {
+    "slug": "vertical-jump",
+    "moveKitId": "697",
+    "exerciseId": "mk_697",
+    "status": "experimental"
+  },
+  {
+    "slug": "walking-knee-hugs",
+    "moveKitId": "559",
+    "exerciseId": "mk_559",
+    "status": "experimental"
+  },
+  {
+    "slug": "walking-lunge-with-twist",
+    "moveKitId": "560",
+    "exerciseId": "mk_560",
+    "status": "experimental"
+  },
+  {
+    "slug": "wall-ball",
+    "moveKitId": "401",
+    "exerciseId": "wall_ball",
+    "status": "base-match"
+  },
+  {
+    "slug": "wall-sit",
+    "moveKitId": "206",
+    "exerciseId": "mk_206",
+    "status": "experimental"
+  },
+  {
+    "slug": "weighted-parallel-bar-straight-leg-raise",
+    "moveKitId": "561",
+    "exerciseId": "mk_561",
+    "status": "experimental"
+  },
+  {
+    "slug": "weighted-pull-ups",
+    "moveKitId": "402",
+    "exerciseId": "mk_402",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-grip-barbell-bench-press",
+    "moveKitId": "403",
+    "exerciseId": "mk_403",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-grip-barbell-curl",
+    "moveKitId": "404",
+    "exerciseId": "mk_404",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-grip-lat-pulldown",
+    "moveKitId": "405",
+    "exerciseId": "mk_405",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-grip-pull-up",
+    "moveKitId": "406",
+    "exerciseId": "mk_406",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-grip-seated-cable-row",
+    "moveKitId": "407",
+    "exerciseId": "mk_407",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-incline-push-up",
+    "moveKitId": "562",
+    "exerciseId": "mk_562",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-push-up",
+    "moveKitId": "563",
+    "exerciseId": "mk_563",
+    "status": "experimental"
+  },
+  {
+    "slug": "wide-push-ups",
+    "moveKitId": "564",
+    "exerciseId": "mk_564",
+    "status": "experimental"
+  },
+  {
+    "slug": "worlds-greatest-stretch",
+    "moveKitId": "565",
+    "exerciseId": "mk_565",
+    "status": "experimental"
+  },
+  {
+    "slug": "wrist-roller",
+    "moveKitId": "408",
+    "exerciseId": "mk_408",
+    "status": "experimental"
+  },
+  {
+    "slug": "yates-row",
+    "moveKitId": "409",
+    "exerciseId": "mk_409",
+    "status": "experimental"
+  },
+  {
+    "slug": "z-press",
+    "moveKitId": "410",
+    "exerciseId": "mk_410",
+    "status": "experimental"
+  },
+  {
+    "slug": "zercher-squat",
+    "moveKitId": "411",
+    "exerciseId": "mk_411",
+    "status": "experimental"
+  },
+  {
+    "slug": "zottman-curl",
+    "moveKitId": "412",
+    "exerciseId": "mk_412",
+    "status": "experimental"
+  }
+]

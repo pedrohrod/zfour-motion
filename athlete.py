@@ -63,6 +63,7 @@ class Athlete:
         self.neck=hip+self.u*.538
         self.gaze=self.u
         self.support={}
+        self.turn=0
         self.legs={}
         self.arms={}
     def H(self,s):return self.hip+self.z*s*.101
@@ -85,7 +86,8 @@ class Athlete:
         for s in sides:
             oval(self.neck+z*.105*s,.092,TOP,.046,.059,u,f)
             oval(self.neck+z*.16*s,.088,SKIN,.056,.067,u,f)
-        head(self.neck,self.gaze,np.cross(self.gaze,z),z)
+        face=np.cross(self.gaze,z)*cos(self.turn)+z*sin(self.turn)
+        head(self.neck,self.gaze,face,np.cross(face,self.gaze))
         for s in sides:
             a=self.H(s)
             k,b,d=self.legs[s]

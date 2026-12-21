@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 dist/
 .DS_Store
+videos/mk_*.mp4
+posters/mk_*.jpg
+all.html
+all-exercises.json

@@ -1,62 +1,74 @@
-# Zfour Motion v2 • 26 exercícios
-[Ver demonstração](preview.mp4) · [Catálogo JSON](exercises.json)
+# Zfour Motion
 
-<img src="posters/push_up.jpg" width="30%" alt="Flexão"> <img src="posters/glute_bridge.jpg" width="30%" alt="Ponte"> <img src="posters/squat.jpg" width="30%" alt="Agachamento">
+An offline exercise library and procedural 3D renderer. Clone the repository and open [index.html](index.html) locally to search the **87 included clips** by exercise, equipment or ID. No API key or build step is needed for playback.
 
+[Watch the preview](preview.mp4) · [Exercise catalog](exercises.json) · [MoveKit crosswalk](data/crosswalk.json) · [Attribution](ATTRIBUTION.md)
 
-Fundo marfim (#F9F8F5 antes da compressão), iluminação suave e colchonete em exercícios selecionados. A câmera tem enquadramento fixo para cada exercício. A orientação horizontal é espelhada em relação à v1.
+<img src="posters/push_up.jpg" width="32%" alt="Push-up"><img src="posters/wger_184.jpg" width="32%" alt="Barbell deadlift"><img src="posters/glute_bridge.jpg" width="32%" alt="Glute bridge">
 
-Abra index.html após extrair o ZIP. A galeria funciona offline, com busca em dois idiomas, filtros por grupo e controle de velocidade. Zfour-Galeria-v2.html é a versão independente, com os arquivos incorporados.
+## Choose a collection
 
-## Integração
-Para o app, copie exercises.json, videos/ e posters/ mantendo os caminhos relativos. Use id como chave estável. A pasta videos/ contém MP4 H.264 540 × 540, yuv420p, 30 fps, sem áudio, com faststart. Carregue a capa primeiro e reproduza apenas o vídeo ativo. Exemplo para Web, com a URL absoluta do catálogo e um elemento video.
+| Collection | Entries | How to use |
+| --- | ---: | --- |
+| Training plan | 26 | Included in the repository with stable IDs such as `squat` |
+| Additional exercises | 61 | Included with the supplied `wger_*` IDs |
+| Extended studies | 651 | Run `make full` to generate the `mk_*` files locally |
+
+The [reference dataset](data/movekit.json) contains 697 MoveKit records. The crosswalk maps 46 to existing entries and 651 to experimental studies. The expanded gallery has 738 IDs. Several IDs share a motion, including `bird_dog` and `wger_957`. The expanded manifest flags byte-identical encodings with `sharedWith`. A different file hash does not necessarily mean a different technique.
+
+**Review status.** All clips are prototypes. Use the extended collection to review movement families. Some studies share a generic pose or omit details of the named variation, such as grip, resistance, machine geometry, balance, or phases of a compound lift. The renderer approximates contact with the ground and equipment. Running, walking and sled exercises use a fixed stage. Check each movement with a qualified coach before presenting it as instruction. Technical tests cover media integrity only.
+
+## Use in an app
+
+Copy `exercises.json`, `videos/` and `posters/` together. Paths are relative to the catalog. Each silent H.264 MP4 is 540 × 540 at 30 fps with a matching JPEG. Use the exercise ID as a key and load only the active clip. Duration is the loop length in seconds. The app controls sets, time and distance.
 
 ```js
-async function selectExercise(url, id, player) {
-  const response = await fetch(url)
-  if (!response.ok) throw new Error(String(response.status))
-  const item = (await response.json()).find(x => x.id === id)
-  if (!item) throw new Error('Exercício desconhecido')
-  Object.assign(player, {controls:true, loop:true, muted:true, playsInline:true,
-    poster:new URL(item.poster, response.url).href,
-    src:new URL(item.video, response.url).href})
-  return item.name['pt-BR']
+async function loadExercise(catalogUrl, id, video) {
+  const response = await fetch(catalogUrl)
+  if (!response.ok) throw new Error('Catalog request failed')
+  const exercise = (await response.json()).find(item => item.id === id)
+  if (!exercise) throw new Error('Unknown exercise')
+  Object.assign(video, {
+    loop: true, muted: true, playsInline: true, controls: true,
+    poster: new URL(exercise.poster, response.url).href,
+    src: new URL(exercise.video, response.url).href
+  })
+  return exercise.name.en
 }
 ```
 
-duration mede o loop em segundos, sem prescrever a duração de uma série. mode distingue repetições, alternância e isometria. run_km é uma passada cíclica. O app controla distância, tempo e contagem. As mídias independem de API e não utilizam arquivos do MoveKit.
+## Build on Linux
 
-## Gerar localmente
-Linux com Python 3.10 ou superior, g++, FFmpeg com libx264 e ffprobe. Execute tudo na raiz extraída.
+Use Python 3.10+, GNU Make, g++ with C++17, FFmpeg with libx264, and ffprobe. Run commands from the repository root.
 
-```bash
+```sh
 python3 -m venv .venv
-source .venv/bin/activate
+. .venv/bin/activate
 python -m pip install -r requirements.txt
-g++ -std=c++17 -shared -fPIC -O3 -ffast-math studio.cpp -o studio.so
-python render.py
-python validate.py
-python export.py
+make check
+make full
+make check-all
 ```
 
-Para regenerar só um subconjunto, use por exemplo `python render.py squat rowing`. Valide e exporte novamente. A saída fica em dist/. A geração usa cinco processos. Reduza o número em render.py em máquinas menores.
+`make full` uses the 87 tracked clips and renders the additional studies. Open `all.html` locally or use `all-exercises.json`. The portable archive is written to `dist/zfour-motion-complete.zip`. The command runs six CPU workers. The extended media and distribution files are ignored by Git. `make base` regenerates the 87 included clips. `make export` repackages existing base clips.
 
-## Adicionar um movimento
-1. Defina uma função em movements.py recebendo t de 0 a 1 e devolvendo um Athlete. X é a frente, Y a altura e Z a lateral, em metros. view fixa a câmera. wave(t) completa uma repetição. Posicione pés e mãos com leg e arm para resolver as articulações ou forneça joelhos e cotovelos explícitos.
-2. Registre a função em moves com um id novo. Para criar uma variação, reutilize as funções existentes. Exemplo de um banco mais baixo, sem alterar o original.
+To work on a single exercise after building `studio.so`:
 
-```python
-# movements.py, após o registro dos demais
-moves['low_incline_push_up'] = lambda t: press_floor(t, .28)
-# catalog.py, dentro de specs
-# 'low_incline_push_up': ('Flexão em banco baixo', 'Low incline push-up', 'bench', 'bodyweight', 'rep', 3, .24),
+```sh
+python render.py wger_184
+python validate.py wger_184
+python expanded.py mk_298
+python validate.py --all mk_298
 ```
 
-3. Ajuste o banco no eixo X para o novo apoio. Cadastre os metadados em specs antes de renderizar. Verifique poses com `python check.py 26 27 0 .25 .5 .75` para o 27º item em moves. Veja /tmp/poses.jpg.
-4. Gere o vídeo, valide e revise os apoios, a simetria, o enquadramento e a técnica. A comparação de t=0 com t=1 ocorre antes da compressão. O quadro repetido é omitido no MP4 para evitar uma pausa no loop.
+## Add an exercise
 
-## Projeto
-athlete.py mantém as proporções, rosto, roupa e tênis. equipment.py contém os acessórios. geometry.py resolve a cinemática e se comunica com o renderizador 3D de CPU studio.cpp. O modelo é procedural, sem dependência de FBX ou Blender.
+1. Write a function in `movements.py` that accepts a cycle phase from 0 to 1 and returns an `Athlete`. Coordinates use metres. X points forward, Y points up and Z spans the body. Use `view` to set the camera and `arm` and `leg` for joint targets.
+2. Add its stable ID to `moves` and the English metadata to `catalog.py`. For the 61 additional IDs, see `requested.tsv` and `extra.py`. Keep `data/movekit.json` in its original order because `plan.py` references that frozen snapshot by row.
+3. Render the clip, inspect start, middle and end poses, and run the validator. Run `make export` to refresh the gallery.
 
-## Limites e publicação
-Protótipos para revisão técnica com profissional de educação física. Mãos, articulações e contatos são simplificados. Corrida, caminhadas e trenó representam deslocamento em espaço fixo. No sled_pull, mãos e marcas da corda se movem e o trenó permanece em posição. O burpee inclui retorno ao ponto inicial. Os testes de vídeo não certificam biomecânica. Antes de publicar, escolha explicitamente licenças de código e de mídia para os colaboradores.
+The renderer checks the pose at phase 0 against phase 1 before encoding and omits the repeated end frame. The validator decodes each file and checks frame count, format, edge clearance, motion and loop continuity.
+
+## Credits
+
+Exercise metadata adapted from [MoveKit](https://movekit.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [ATTRIBUTION.md](ATTRIBUTION.md) for changes and attribution. The repository uses locally generated media. The dataset license covers only the attributed metadata. No separate license has been selected for the code or animations.

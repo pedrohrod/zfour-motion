@@ -1,4 +1,5 @@
-from movements import *
+from catalog import moves
+from geometry import pixels
 from PIL import Image
 import sys
 ids=list(moves)[int(sys.argv[1]):int(sys.argv[2])]

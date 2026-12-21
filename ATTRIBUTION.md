@@ -1,0 +1,7 @@
+## Exercise data
+
+Exercise data by [MoveKit](https://movekit.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+This project uses the 697 records retrieved on 2026-12-21 from [the public dataset](https://movekit-dev.github.io/exercise-database/data/exercises.json). Changes include field selection, English names, merged records, local identifiers, movement families and a crosswalk to Zfour Motion. Preserve this attribution and the license link when distributing the data or incorporating it into an app.
+
+All rendered media here use the local procedural renderer. No MoveKit preview, coaching text, poster or commercial animation is included. The data license applies only to the attributed metadata. The wger_* keys and their labels were supplied by the project owner. No wger media was imported.

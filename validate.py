@@ -1,19 +1,48 @@
-from render import *
-for key,spec in catalog.items():
-    meta=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',spec['video']]))['streams']
-    assert len(meta)==1
-    v=meta[0]
-    assert (v['width'],v['height'],v['codec_name'],v['pix_fmt'])==(540,540,'h264','yuv420p')
-    assert int(v['nb_frames'])==FPS*spec['duration'] and v['avg_frame_rate']=='30/1'
-    assert np.array_equal(frame(key,0),frame(key,1)),key
-    Image.open(spec['poster']).verify()
-    raw=subprocess.check_output(['ffmpeg','-loglevel','error','-xerror','-i',spec['video'],'-vf','scale=135:135','-pix_fmt','gray','-f','rawvideo','-'])
-    a=np.frombuffer(raw,dtype='uint8').reshape(-1,135,135).astype(float)
-    assert len(a)==int(v['nb_frames'])
-    edges=249-min(a[:,:2].min(),a[:,-2:].min(),a[:,:,:2].min(),a[:,:,-2:].min())
-    change=np.abs(a-np.roll(a,1,axis=0)).mean(axis=(1,2))
-    print(key,len(a),'max edge',edges,'seam',round(float(change[0]),2),'max step',round(float(change.max()),2))
-    assert edges<75,key
-    assert change[0]<=change[1:].max()*1.25+.1,key
-    if spec['mode']!='hold':assert change.max()>.1
-print('validated',len(catalog))
+"""Check output format, decoded frames, loop seam, borders and stills."""
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import subprocess, json, hashlib
+import numpy as np
+from PIL import Image
+
+def inspect(spec):
+    video = spec['video']
+    assert Path(video).stem == spec['id']
+    info = subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',video])
+    streams = json.loads(info)['streams']
+    assert len(streams) == 1
+    v = streams[0]
+    assert (v['width'],v['height'],v['codec_name'],v['pix_fmt']) == (540,540,'h264','yuv420p')
+    assert int(v['nb_frames']) == 30*spec['duration'] and v['avg_frame_rate']=='30/1'
+    with Image.open(spec['poster']) as image:
+        assert image.size==(540,540)
+        image.verify()
+    raw = subprocess.check_output(['ffmpeg','-threads','1','-loglevel','error','-xerror','-i',video,
+        '-threads','1','-vf','scale=135:135','-pix_fmt','gray','-f','rawvideo','-'])
+    frames=np.frombuffer(raw,dtype='uint8').reshape(-1,135,135).astype(float)
+    assert len(frames)==int(v['nb_frames'])
+    border=min(frames[:,:2].min(),frames[:,-2:].min(),frames[:,:,:2].min(),frames[:,:,-2:].min())
+    changes=np.abs(frames-np.roll(frames,1,axis=0)).mean(axis=(1,2))
+    assert border>174, ('border',border)
+    assert changes[0]<=changes[1:].max()*1.25+.1, ('loop',changes[0],changes.max())
+    if spec['mode']!='hold':
+        assert np.ptp(frames,axis=0).max()>22, 'no motion'
+    return hashlib.sha256(Path(video).read_bytes()).hexdigest()
+
+def check(spec):
+    try:return inspect(spec)
+    except Exception as exc:
+        print('FAILED',spec['id'],repr(exc),flush=True)
+        return None
+
+if __name__=='__main__':
+    from catalog import catalog
+    if '--all' in sys.argv:
+        from expanded import catalog
+    chosen=[x for x in sys.argv[1:] if x!='--all']
+    rows=list(catalog.values()) if not chosen else [catalog[x] for x in chosen]
+    with ThreadPoolExecutor(4) as pool:
+        sums=list(pool.map(check,rows))
+    print(len(rows)-sums.count(None),'of',len(rows),'passed;',len(set(sums)-{None}),'distinct MP4 files')
+    if None in sums:raise SystemExit(1)
