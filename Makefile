@@ -1,6 +1,6 @@
 PYTHON ?= python3
 CXX ?= g++
-.PHONY: base full check check-all export
+.PHONY: base full check check-all export themes check-themes
 studio.so: studio.cpp
 	$(CXX) -std=c++17 -O3 -ffast-math -shared -fPIC $< -o $@
 base: studio.so
@@ -15,3 +15,9 @@ check-all: studio.so
 	$(PYTHON) validate.py --all
 export: studio.so
 	$(PYTHON) export.py
+themes: studio.so
+	ZM_THEME=light $(PYTHON) render.py
+	ZM_THEME=dark $(PYTHON) render.py
+check-themes: studio.so
+	$(PYTHON) validate.py --dir themes/light
+	$(PYTHON) validate.py --dir themes/dark

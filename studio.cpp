@@ -20,6 +20,8 @@ float zoom,depth[N][N];
 uint8_t rgb[N][N][3];
 V project(V p){p=p-origin;return {N*.5f+zoom*rightv.dot(p),N*.5f-zoom*up.dot(p),cam.dot(p)};}
 bool mat;float matx,matlength;
+int bgr=249,bgg=248,bgb=245;
+extern "C" void backdrop(int r,int g,int b){bgr=r;bgg=g;bgb=b;}
 extern "C" void pad(double x,double length){mat=true;matx=x;matlength=length;}
 extern "C" void start(double x,double y,double size,double yaw,double tilt){
  mat=false;
@@ -125,7 +127,7 @@ extern "C" void finish(unsigned char *out){
  blur(3);blur(4);blur(3);
  for(int y=0;y<N;y+=2)for(int x=0;x<N;x+=2){
  float f=surface[y][x]*min(1.f,1-mask[y/2][x/2]);
- V c={249,248,245};
+ V c={(float)bgr,(float)bgg,(float)bgb};
  if(mat){
  float a=(x-N*.5f)/zoom,b=((y-N*.5f)/zoom-origin.y*up.y)/cam.y;
  float dx=max(0.f,abs(origin.x+a*rightv.x-b*rightv.z-matx)-matlength*.5f+.084f);

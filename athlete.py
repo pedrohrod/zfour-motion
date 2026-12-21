@@ -1,7 +1,7 @@
 from geometry import *
 SKIN=0xd09473
-HAIR=0x241c1c
-TOP=0x202f39
+HAIR=0x3b2f2d if THEME=='dark' else 0x241c1c
+TOP=0x5f6e7b if THEME=='dark' else 0x202f39
 SHORT=0x45505a
 SHOE=0x59636b
 SOLE=0xe4e6e3

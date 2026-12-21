@@ -6,6 +6,12 @@ lib=c.CDLL(str(Path(__file__).resolve().with_name('studio.so')))
 lib.start.argtypes=[c.c_double]*5
 lib.shadow.argtypes=[c.c_double]*4
 lib.pad.argtypes=[c.c_double]*2
+lib.backdrop.argtypes=[c.c_int]*3
+import os
+THEME=os.environ.get('ZM_THEME','studio')
+BACKDROPS={'studio':(249,248,245),'light':(255,255,255),'dark':(18,19,22)}
+if THEME not in BACKDROPS:raise SystemExit('ZM_THEME must be studio, light or dark')
+lib.backdrop(*BACKDROPS[THEME])
 def V(x=0,y=0,z=0):return np.array((x,y,z),float)
 X,Y,Z=V(1),V(0,1),V(0,0,1)
 def unit(p):return p/max(1e-9,np.linalg.norm(p))
