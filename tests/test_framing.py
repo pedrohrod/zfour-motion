@@ -1,7 +1,7 @@
 """Every clip is framed so the athlete fills 80-92% of the frame without touching its edges.
 
-Frames are rendered with shadows and the floor mat switched off, so "content" means the
-body and the equipment: pixels that differ from the flat backdrop.
+Frames are rendered with floor shadows switched off, so "content" means the body, the
+equipment and the floor mat: pixels that differ from the flat backdrop.
 """
 import os
 import sys

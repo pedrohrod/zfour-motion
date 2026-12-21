@@ -26,10 +26,18 @@ double bu0,bu1,bv0,bv1; // projected extents (metres) collected while measuring
 int bgr=249,bgg=248,bgb=245;
 extern "C" void backdrop(int r,int g,int b){bgr=r;bgg=g;bgb=b;}
 extern "C" int out_size(){return OUT;}
-extern "C" void decorations(int on){decor=on;} // floor shadows and mat; off for pixel-exact silhouettes
+extern "C" void decorations(int on){decor=on;} // floor shadows; off to judge the silhouette alone
 extern "C" void measure(int on){measuring=on;bu0=bv0=1e9;bu1=bv1=-1e9;}
 extern "C" void bounds(double *o){o[0]=bu0;o[1]=bu1;o[2]=bv0;o[3]=bv1;}
-extern "C" void pad(double x,double length){if(!decor)return;mat=true;matx=x;matlength=length;}
+extern "C" void pad(double x,double length){
+ mat=true;matx=x;matlength=length;
+ if(!measuring)return;
+ // The floor mat is support: keep all of it (plus its soft edge) inside the frame.
+ for(int i:{-1,1})for(int j:{-1,1}){
+ V p={float(x+i*(length*.5+.04)),0,j*.44f};
+ double a=rightv.dot(p),b=up.dot(p);
+ bu0=min(bu0,a);bu1=max(bu1,a);bv0=min(bv0,b);bv1=max(bv1,b);
+ }}
 extern "C" void start(double x,double y,double size,double yaw,double tilt){
  mat=false;
  origin={(float)x,(float)y,0}; zoom=N/size;

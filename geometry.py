@@ -56,7 +56,7 @@ def decorations(on):lib.decorations(int(on))
 def measure(draw,phases):
     """Projected bounding box (u0,u1,v0,v1, metres) of every part drawn at the given phases.
 
-    draw(t) builds the pose and calls its draw(). Shadows and the floor mat are ignored.
+    draw(t) builds the pose and calls its draw(). Floor shadows are ignored; the floor mat counts.
     """
     global FRAME
     FRAME=None
