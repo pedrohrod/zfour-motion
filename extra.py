@@ -431,13 +431,17 @@ def create(n,t):
         m.leg(1,V(.133,.069,-.132),V(.226,.081,.27),-Z*.83+X*.51)
         for s in sides:m.arm(s,V(.412+.263*q,.047,.332*s),bend=-X)
         return m
+    from legs import SPECS,create as legs_create
+    if n in SPECS:return legs_create(n,t)
     raise ValueError(n)
 def register(moves,specs):
     for i,line in enumerate(open('requested.tsv')):
         num,en,gear=line.strip().split('\t')
         key='wger_'+num
         n=int(num)
-        group=next(g for end,g in [(10,'hip'),(20,'calf'),(34,'core'),(43,'upper'),(45,'full'),(61,'mobility')] if i<end)
+        group=next(g for end,g in [(10,'hip'),(20,'calf'),(34,'core'),(43,'upper'),(45,'full'),(61,'mobility'),(79,'legs')] if i<end)
         alt=n in (957,1091,1325)
         specs[key]=(en,gear,group,'alternating' if alt else 'rep',6 if alt or n==1556 else 3,.25 if alt else .5)
+        from legs import SPECS
+        if n in SPECS:specs[key]=(en,gear,group)+SPECS[n]
         moves[key]=lambda t,n=n:create(n,t)
