@@ -56,6 +56,10 @@ Each `themes/<theme>/exercises.json` has the same content as the root catalog, a
 
 Every clip has a review status in [REVIEW.md](REVIEW.md).
 
+## Serve the clips from a CDN
+
+`make dist` packages the light and dark clips into `dist/` with content-hashed file names, a `manifest.json`, and Cloudflare Pages `_headers` (immutable caching, CORS). `make dist-check` runs its tests. See [docs/HOSTING.md](docs/HOSTING.md) for Pages and R2 deployment and for how an app should consume the manifest.
+
 ## Build on Linux
 
 Use Python 3.10+, GNU Make, g++ with C++17, FFmpeg with libx264, and ffprobe. Run commands from the repository root.
