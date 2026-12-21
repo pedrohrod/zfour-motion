@@ -7,6 +7,9 @@ lib.start.argtypes=[c.c_double]*5
 lib.shadow.argtypes=[c.c_double]*4
 lib.pad.argtypes=[c.c_double]*2
 lib.backdrop.argtypes=[c.c_int]*3
+lib.decorations.argtypes=[c.c_int]
+lib.measure.argtypes=[c.c_int]
+SIZE=lib.out_size()  # output pixels per side, set by studio.cpp
 import os
 THEME=os.environ.get('ZM_THEME','studio')
 BACKDROPS={'studio':(249,248,245),'light':(255,255,255),'dark':(18,19,22)}
@@ -38,9 +41,37 @@ def ik(a,b,bend,l=.44,r=.43):
     n=vec/d
     u=(d*d+l*l-r*r)/(2*d)
     return a+n*u+unit(bend-n*(bend@n))*sqrt(max(0,l*l-u*u))
+FRAME=None  # (u centre, v centre, size) in camera-plane metres; overrides view() when set
+FILL=.88    # share of the frame taken by the longest side of the clip's bounding box
 def view(cx,cy,size,yaw=.36,tilt=.185):
+    global _camera
+    _camera=yaw,tilt
+    if FRAME:
+        uc,vc,size=FRAME
+        # World point on the floor plane (z=0) whose projection is the box centre.
+        cx=uc/cos(yaw)
+        cy=(vc+cx*sin(tilt)*sin(yaw))/cos(tilt)
     lib.start(cx,cy,size,yaw,tilt)
+def decorations(on):lib.decorations(int(on))
+def measure(draw,phases):
+    """Projected bounding box (u0,u1,v0,v1, metres) of every part drawn at the given phases.
+
+    draw(t) builds the pose and calls its draw(). Shadows and the floor mat are ignored.
+    """
+    global FRAME
+    FRAME=None
+    box=(c.c_double*4)()
+    lib.measure(1)
+    try:
+        for t in phases:draw(t)
+        lib.bounds(box)
+    finally:lib.measure(0)
+    return tuple(box)
+def fit(box,fill=FILL):
+    """Fixed camera (u centre, v centre, size) putting the longest side of box at fill of the frame."""
+    u0,u1,v0,v1=box
+    return (u0+u1)/2,(v0+v1)/2,max(u1-u0,v1-v0)/fill
 def pixels():
-    im=np.empty((540,540,3),np.uint8)
+    im=np.empty((SIZE,SIZE,3),np.uint8)
     lib.finish(c.c_void_p(im.ctypes.data))
     return im[:,::-1].copy()

@@ -3,7 +3,9 @@
 #include <algorithm>
 #include <cstdint>
 using namespace std;
-constexpr int N=1080;
+constexpr int OUT=720;      // output size in pixels
+constexpr int N=OUT*2;      // 2x supersampled raster
+constexpr float SC=N/1080.f; // pixel radii below were tuned at N=1080
 struct V{
  float x,y,z;
  V operator+(V b)const{return{x+b.x,y+b.y,z+b.z};}
@@ -19,16 +21,22 @@ float mask[M][M],tmp[M][M],surface[N][N];
 float zoom,depth[N][N];
 uint8_t rgb[N][N][3];
 V project(V p){p=p-origin;return {N*.5f+zoom*rightv.dot(p),N*.5f-zoom*up.dot(p),cam.dot(p)};}
-bool mat;float matx,matlength;
+bool mat,measuring,decor=true;float matx,matlength;
+double bu0,bu1,bv0,bv1; // projected extents (metres) collected while measuring
 int bgr=249,bgg=248,bgb=245;
 extern "C" void backdrop(int r,int g,int b){bgr=r;bgg=g;bgb=b;}
-extern "C" void pad(double x,double length){mat=true;matx=x;matlength=length;}
+extern "C" int out_size(){return OUT;}
+extern "C" void decorations(int on){decor=on;} // floor shadows and mat; off for pixel-exact silhouettes
+extern "C" void measure(int on){measuring=on;bu0=bv0=1e9;bu1=bv1=-1e9;}
+extern "C" void bounds(double *o){o[0]=bu0;o[1]=bu1;o[2]=bv0;o[3]=bv1;}
+extern "C" void pad(double x,double length){if(!decor)return;mat=true;matx=x;matlength=length;}
 extern "C" void start(double x,double y,double size,double yaw,double tilt){
  mat=false;
- for(auto &row:mask)fill(row,row+M,0.f);
  origin={(float)x,(float)y,0}; zoom=N/size;
  rightv={(float)cos(yaw),0,(float)-sin(yaw)};
  cam={(float)(sin(yaw)*cos(tilt)),(float)sin(tilt),(float)(cos(yaw)*cos(tilt))}; up=cam.cross(rightv);
+ if(measuring)return;
+ for(auto &row:mask)fill(row,row+M,0.f);
  for(int j=0;j<N;j++){
  for(int i=0;i<N;i++){
  depth[j][i]=-20;
@@ -36,6 +44,7 @@ extern "C" void start(double x,double y,double size,double yaw,double tilt){
  }}
 }
 extern "C" void shadow(double x,double z,double radius,double strength){
+ if(measuring||!decor)return;
  V p=project({float(x),0,float(z)});
  float r=zoom*radius,h=r*cam.y+4;
  for(int j=max(0,int(p.y-h));j<min(N,int(p.y+h+1));j++)
@@ -108,6 +117,13 @@ extern "C" void loft(double *v,int m,int color,int k){
  float angle=(i+(k==4?.5:0))*6.2831853/k;
  pos[j][i]=a+(b-a)*h[0]+f*(h[3]+h[1]*cosf(angle))+w*(h[2]*sinf(angle));
  }}
+ if(measuring){
+ for(int j=0;j<m;j++)for(int i=0;i<k;i++){
+ double a=rightv.dot(pos[j][i]),b=up.dot(pos[j][i]);
+ bu0=min(bu0,a);bu1=max(bu1,a);bv0=min(bv0,b);bv1=max(bv1,b);
+ }
+ return;
+ }
  for(int j=0;j<m;j++)for(int i=0;i<k;i++){
  V u=pos[j][(i+1)%k]-pos[j][(i+k-1)%k],d=pos[min(m-1,j+1)][i]-pos[max(0,j-1)][i];
  V n=d.cross(u).unit();
@@ -119,12 +135,14 @@ extern "C" void loft(double *v,int m,int color,int k){
  }
  for(int j=1;j<m;j++)for(int i=0;i<k;i++){
  int h=(i+1)%k;
+ if(decor){
  cast(floorPts[j-1][i],floorPts[j][i],floorPts[j][h]);
  cast(floorPts[j-1][i],floorPts[j][h],floorPts[j-1][h]);
+ }
  triangle(pts[j-1][i],pts[j][i],pts[j][h]);triangle(pts[j-1][i],pts[j][h],pts[j-1][h]);
  }}
 extern "C" void finish(unsigned char *out){
- blur(3);blur(4);blur(3);
+ blur(round(3*SC));blur(round(4*SC));blur(round(3*SC));
  for(int y=0;y<N;y+=2)for(int x=0;x<N;x+=2){
  float f=surface[y][x]*min(1.f,1-mask[y/2][x/2]);
  V c={(float)bgr,(float)bgg,(float)bgb};
@@ -142,9 +160,10 @@ extern "C" void finish(unsigned char *out){
  // Short range contact occlusion and antialiasing
  for(int y=0;y<N;y+=2)for(int x=0;x<N;x+=2){
  float d=depth[y][x],factor=.25;
- if(d>-10&&x>=16&&x<N-16&&y>=16&&y<N-16){
+ const int E=round(16*SC),R1=round(5*SC),R2=round(14*SC),A=round(3*SC);
+ if(d>-10&&x>=E&&x<N-E&&y>=E&&y<N-E){
  float occ=0;
- for(int r:{5,14})for(int j=-r;j<=r;j+=r)for(int i=-r;i<=r;i+=r){
+ for(int r:{R1,R2})for(int j=-r;j<=r;j+=r)for(int i=-r;i<=r;i+=r){
  float h=(depth[y+j][x+i]-d)*zoom;
  if(h>r*.7f&&h<zoom*.25f)occ+=min(1.f,h/r-.7f);
  }
@@ -152,9 +171,9 @@ extern "C" void finish(unsigned char *out){
  }
  for(int i=0;i<3;i++){
  float value=.25f*(rgb[y][x][i]+rgb[y+1][x][i]+rgb[y][x+1][i]+rgb[y+1][x+1][i]);
- if(d>-10 && x>7 && y>7 && x<N-8 && y<N-8){
+ if(d>-10 && x>2*A+1 && y>2*A+1 && x<N-2*A-2 && y<N-2*A-2){
  float sum=0,weight=0;
- for(int dy=-6;dy<=6;dy+=3)for(int dx=-6;dx<=6;dx+=3){
+ for(int dy=-2*A;dy<=2*A;dy+=A)for(int dx=-2*A;dx<=2*A;dx+=A){
  float w=max(0.f,1-abs(d-depth[y+dy][x+dx])*37);
  if(abs(int(rgb[y+dy][x+dx][0])-int(rgb[y][x][0]))<80){
  sum+=w*rgb[y+dy][x+dx][i];weight+=w;
