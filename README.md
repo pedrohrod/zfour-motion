@@ -20,7 +20,7 @@ The [reference dataset](data/movekit.json) contains 697 MoveKit records. The cro
 
 ## Use in an app
 
-Copy `exercises.json`, `videos/` and `posters/` together. Paths are relative to the catalog. Each silent H.264 MP4 is 540 × 540 at 30 fps with a matching JPEG. Use the exercise ID as a key and load only the active clip. Duration is the loop length in seconds. The app controls sets, time and distance.
+Copy `exercises.json`, `videos/` and `posters/` together. Paths are relative to the catalog. Each silent H.264 MP4 is 720 × 720 at 30 fps with a matching JPEG. Use the exercise ID as a key and load only the active clip. Duration is the loop length in seconds. The app controls sets, time and distance.
 
 ```js
 async function loadExercise(catalogUrl, id, video) {
@@ -89,6 +89,8 @@ python validate.py --all mk_298
 1. Write a function in `movements.py` that accepts a cycle phase from 0 to 1 and returns an `Athlete`. Coordinates use metres. X points forward, Y points up and Z spans the body. Use `view` to set the camera and `arm` and `leg` for joint targets.
 2. Add its stable ID to `moves` and the English metadata to `catalog.py`. For the 79 additional IDs, see `requested.tsv` and `extra.py`. Keep `data/movekit.json` in its original order because `plan.py` references that frozen snapshot by row.
 3. Render the clip, inspect start, middle and end poses, and run the validator. Run `make export` to refresh the gallery.
+
+Each clip gets its own fixed camera: before rendering, `render.py` measures the projected body, equipment and floor mat over every frame and picks one centre and size so the longest side fills 88% of the frame (yaw and tilt stay as written in the movement). Each mp4 must stay under 450 KB; `render.py` raises the CRF for a clip until it fits (none needed so far).
 
 The renderer checks the pose at phase 0 against phase 1 before encoding and omits the repeated end frame. The validator decodes each file and checks frame count, format, edge clearance, motion and loop continuity.
 

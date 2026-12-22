@@ -13,14 +13,15 @@ def inspect(spec,root=Path(".")):
     streams = json.loads(info)['streams']
     assert len(streams) == 1
     v = streams[0]
-    assert (v['width'],v['height'],v['codec_name'],v['pix_fmt']) == (540,540,'h264','yuv420p')
+    assert (v['width'],v['height'],v['codec_name'],v['pix_fmt']) == (720,720,'h264','yuv420p')
+    assert Path(video).stat().st_size<450_000, 'file over 450 KB'
     assert int(v['nb_frames']) == 30*spec['duration'] and v['avg_frame_rate']=='30/1'
     with Image.open(root/spec['poster']) as image:
-        assert image.size==(540,540)
+        assert image.size==(720,720)
         image.verify()
     raw = subprocess.check_output(['ffmpeg','-threads','1','-loglevel','error','-xerror','-i',video,
-        '-threads','1','-vf','scale=135:135','-pix_fmt','gray','-f','rawvideo','-'])
-    frames=np.frombuffer(raw,dtype='uint8').reshape(-1,135,135).astype(float)
+        '-threads','1','-vf','scale=180:180','-pix_fmt','gray','-f','rawvideo','-'])
+    frames=np.frombuffer(raw,dtype='uint8').reshape(-1,180,180).astype(float)
     assert len(frames)==int(v['nb_frames'])
     border=min(frames[:,:2].min(),frames[:,-2:].min(),frames[:,:,:2].min(),frames[:,:,-2:].min())
     edge_max=max(frames[:,:2].max(),frames[:,-2:].max(),frames[:,:,:2].max(),frames[:,:,-2:].max())
