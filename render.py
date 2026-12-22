@@ -35,7 +35,10 @@ def render(key,themes=THEMES,threads=4):
     # A movement that returns the way it came needs only half of its frames.
     source=[0 if s.n==1 else min(j,count-j) if s.mirror else j for j in range(count)]
     done={i:s.render(i,SIZE,SPP,threads,themes) for i in sorted(set(source))}
-    poster=source[round(spec['posterPhase']*count)%count]
+    # The loop starts on the poster, so a player can swap the picture for the video without a jump.
+    start=round(spec['posterPhase']*count)%count
+    source=source[start:]+source[:start]
+    poster=source[0]
     for theme in themes:
         out=root(theme)
         Image.fromarray(done[poster][theme]).save(out/spec['poster'],quality=92)
