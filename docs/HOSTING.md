@@ -17,6 +17,7 @@ Output (committed clips, nothing is rendered):
 dist/manifest.json            catalog + paths (short cache)
 dist/_headers                 Cloudflare Pages cache/CORS rules
 dist/index.html               tiny landing page
+dist/404.html                 answer for a missing file (without it Pages sends index.html with status 200)
 dist/light/<id>-<sha8>.mp4|jpg
 dist/dark/<id>-<sha8>.mp4|jpg
 ```
@@ -26,13 +27,13 @@ clip gets a new name; an unchanged clip keeps its name. Use `--themes studio` to
 package the root `videos/` and `posters/` instead.
 
 Real numbers for the committed library (`make dist`): 105 exercises,
-210 files per theme (22.0 MiB light, 20.5 MiB dark), 423 files in total
-including `manifest.json`, `_headers` and `index.html`, largest file 440,482 bytes.
+210 files per theme (22.0 MiB light, 20.5 MiB dark), 424 files in total
+including `manifest.json`, `_headers`, `index.html` and `404.html`, largest file 440,482 bytes.
 
 ## 2. Cloudflare Pages (recommended)
 
 Pages limits on the free plan: 25 MiB per file and 20,000 files per deployment.
-This project uses 423 files and its largest file is about 0.42 MiB, far below both.
+This project uses 424 files and its largest file is about 0.42 MiB, far below both.
 
 ```sh
 make dist
@@ -149,3 +150,8 @@ refresh the manifest and retry before giving up on a cached path.
 To avoid that during a large update, copy the files of the previous deployment into
 `dist/light` and `dist/dark` before deploying (names never clash, the hash is part of
 them) and leave them out again a few weeks later.
+
+Check a new deployment on its own `<hash>.<project>.pages.dev` address first. On the
+custom domain, wait about a minute before requesting the new names: a request that
+arrives before the deployment has spread can leave a wrong answer in the cache under
+that name. If that happens, purge those URLs (Caching > Configuration > Custom purge).

@@ -90,6 +90,11 @@ class DistTest(unittest.TestCase):
         self.assertIn('Access-Control-Allow-Origin: *', block)
         self.assertIn('/*\n  X-Content-Type-Options: nosniff', text)
 
+    def test_missing_clips_get_a_404_page(self):
+        fake_repo(self.repo)
+        dist.build(self.out, ['light', 'dark'], self.repo)
+        self.assertIn('File not found', (self.out / '404.html').read_text())
+
     def test_index_page_has_no_external_requests(self):
         html = dist.index_html(105)
         self.assertIn('manifest.json', html)
