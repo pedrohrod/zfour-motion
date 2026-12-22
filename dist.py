@@ -3,7 +3,7 @@
     python3 dist.py [--out dist] [--themes light,dark]
 
 Writes <out>/<theme>/<id>-<sha8>.mp4|jpg (content-hashed, cache forever),
-<out>/manifest.json, <out>/_headers (Cloudflare Pages) and <out>/index.html.
+<out>/manifest.json, <out>/_headers (Cloudflare Pages), <out>/index.html and <out>/404.html.
 Nothing is rendered or modified; only committed files are read.
 """
 import argparse
@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent
 THEMES = ('studio', 'light', 'dark')
 REPO = 'https://github.com/pedrohrod/zfour-motion'
 IMMUTABLE = 'public, max-age=31536000, immutable'
+NOT_FOUND = '<!doctype html>\n<html lang="en">\n<meta charset="utf-8">\n<title>Not found</title>\n<p>File not found. See <a href="/manifest.json">manifest.json</a>.</p>\n</html>\n'
 
 
 class DistError(Exception):
@@ -96,6 +97,8 @@ def build(out, themes, root=ROOT):
         json.dumps(manifest, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
     (out / '_headers').write_text(headers(themes), encoding='utf-8')
     (out / 'index.html').write_text(index_html(len(exercises)), encoding='utf-8')
+    # Without this page Cloudflare Pages answers a missing clip with index.html and status 200.
+    (out / '404.html').write_text(NOT_FOUND, encoding='utf-8')
     stats['largest'] = largest
     return manifest, stats
 
@@ -148,7 +151,7 @@ def main(argv=None):
         s = stats[t]
         total_files += s['files']
         print(f"  {t}: {s['files']} files, {s['bytes']:,} bytes ({s['bytes']/2**20:.1f} MiB)")
-    print(f"  total files (with manifest, _headers, index.html): {total_files + 3}")
+    print(f"  total files (with manifest, _headers, index.html, 404.html): {total_files + 4}")
     print(f"  largest: {stats['largest'][0]} ({stats['largest'][1]:,} bytes)")
 
 
