@@ -1,58 +1,59 @@
-from catalog import moves,catalog
-import geometry
-from geometry import pixels,THEME,SIZE
-from PIL import Image
+"""Render catalog clips: every theme from the same traced frames.
+
+    python render.py [--themes studio,light,dark] [--threads 4] [id ...]
+"""
+import argparse,json,subprocess
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
-import subprocess,sys,json,numpy as np
+import numpy as np
+from PIL import Image
+from catalog import catalog,moves
+from geometry import SIZE
 FPS=30
-CRF=21
+CRF=20
+SPP=12             # rays per pixel before the edge-aware filter
 MAX_BYTES=450_000  # each mp4 must stay below this; the CRF is raised per clip until it fits
-ROOT=Path('.') if THEME=='studio' else Path('themes')/THEME
-def out(path):return str(ROOT/path)
-def frame(key,t):
-    m=moves[key](t)
-    m.draw()
-    return pixels()
-def clip_phases(spec):
-    count=int(FPS*spec['duration'])
-    return [0] if spec['mode']=='hold' else [j/count for j in range(count)]
-def frame_clip(key):
-    """Fix one camera for the whole loop, fitted to the body and equipment at every frame."""
-    spec=catalog[key]
-    geometry.FRAME=None
-    box=geometry.measure(lambda t:moves[key](t).draw(),clip_phases(spec)+[spec['posterPhase']])
-    geometry.FRAME=geometry.fit(box)
+THEMES=('studio','light','dark')
+def root(theme):return Path('.') if theme=='studio' else Path('themes')/theme
 def encode(frames,path,crf):
     cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-s',f'{SIZE}x{SIZE}','-pix_fmt','rgb24','-r',str(FPS),'-i','-',
-        '-an','-c:v','libx264','-threads','2','-crf',str(crf),'-pix_fmt','yuv420p','-movflags','+faststart',path]
+        '-an','-c:v','libx264','-preset','slow','-threads','2','-crf',str(crf),'-pix_fmt','yuv420p','-movflags','+faststart',str(path)]
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as proc:
         for img in frames:proc.stdin.write(img)
     assert proc.returncode==0,path
-def render(key):
+_human=None
+def shot(key):
+    global _human
+    from human import Human,Shot
+    _human=_human or Human()
     spec=catalog[key]
-    frame_clip(key)
+    return Shot(_human,moves[key],1 if spec['mode']=='hold' else int(FPS*spec['duration']))
+def render(key,themes=THEMES,threads=4):
+    spec=catalog[key]
     count=int(FPS*spec['duration'])
-    start=frame(key,0)
-    assert np.max(abs(start.astype(int)-frame(key,1)))<=1,key
-    Image.fromarray(frame(key,spec['posterPhase'])).save(out(spec['poster']),quality=94)
-    first=start.tobytes()
-    frames=[first if spec['mode']=='hold' or not j else frame(key,j/count).tobytes() for j in range(count)]
-    crf=CRF
-    while True:
-        encode(frames,out(spec['video']),crf)
-        if Path(out(spec['video'])).stat().st_size<MAX_BYTES:break
-        crf+=1
-        assert crf<=40,key
-    if crf!=CRF:print('CRF',key,crf,flush=True)
+    s=shot(key)
+    # A movement that returns the way it came needs only half of its frames.
+    source=[0 if s.n==1 else min(j,count-j) if s.mirror else j for j in range(count)]
+    done={i:s.render(i,SIZE,SPP,threads,themes) for i in sorted(set(source))}
+    poster=source[round(spec['posterPhase']*count)%count]
+    for theme in themes:
+        out=root(theme)
+        Image.fromarray(done[poster][theme]).save(out/spec['poster'],quality=92)
+        for crf in range(CRF,41):
+            encode([done[i][theme].tobytes() for i in source],out/spec['video'],crf)
+            if (out/spec['video']).stat().st_size<MAX_BYTES:break
+        else:raise AssertionError(f'{key} does not fit in {MAX_BYTES} bytes')
+        if crf!=CRF:print('CRF',theme,key,crf,flush=True)
     return key
 if __name__=='__main__':
-    for d in ['videos','posters']:(ROOT/d).mkdir(parents=True,exist_ok=True)
-    if THEME=='studio':
-        Path('exercises.json').write_text(json.dumps(list(catalog.values()),indent=2,ensure_ascii=False))
-    else:
-        # Same catalog as the root one (including aliases written by export.py).
-        src=Path('exercises.json')
-        (ROOT/'exercises.json').write_text(src.read_text() if src.is_file() else json.dumps(list(catalog.values()),indent=2,ensure_ascii=False))
-    with ProcessPoolExecutor(5) as pool:
-        for key in pool.map(render,sys.argv[1:] or catalog):print('OK',key,flush=True)
+    p=argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument('ids',nargs='*');p.add_argument('--themes',default=','.join(THEMES));p.add_argument('--threads',type=int,default=4);p.add_argument('--workers',type=int,default=2)
+    a=p.parse_args();themes=a.themes.split(',')
+    if set(themes)-set(THEMES):raise SystemExit('themes must be among '+', '.join(THEMES))
+    text=json.dumps(list(catalog.values()),indent=2,ensure_ascii=False)
+    if Path('exercises.json').is_file():text=Path('exercises.json').read_text(encoding='utf-8')  # keeps the aliases written by export.py
+    for t in themes:
+        for d in('videos','posters'):(root(t)/d).mkdir(parents=True,exist_ok=True)
+        (root(t)/'exercises.json').write_text(text,encoding='utf-8')
+    with ProcessPoolExecutor(a.workers) as pool:
+        for key in pool.map(render,a.ids or catalog,*[[x]*len(a.ids or catalog) for x in(themes,a.threads)]):print('OK',key,flush=True)

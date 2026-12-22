@@ -168,7 +168,7 @@ def floor_sit(q,n):
     view(.316,.581,2.063,.44,.25)
     m=Athlete(V(0,.129),tilt(.26+.26*q if n in (1274,1275) else -.65+.251*q))
     ang=1.22*q if n==1105 else .12
-    if n==1193:twist(m,1.34*(2*q-1))
+    if n==1193:twist(m,.9*(2*q-1))
     for s in sides:
         if n in (1274,1275):
             a=flat(.864,s)
@@ -183,8 +183,9 @@ def floor_sit(q,n):
             m.leg(s,a,k,tilt(.58))
             if n==1105:m.arm(s,V(-.497,.044,.254*s),bend=-X)
             else:
-                p=V(.362,.395,.375*(2*q-1))
-                m.arm(s,p+Z*s*.043,bend=-Y)
+                # an arc over the thighs, towards the side the chest turns to
+                p=V(.17,.63-.17*(2*q-1)**2,.27*(1-2*q))
+                m.arm(s,p+Z*s*.043,bend=-Y+Z*s*.6)
     if n==1193:bell(p,Z)
     return m
 def rolling(t,n):
@@ -197,13 +198,13 @@ def rolling(t,n):
     rod(V(x,.09,-.302),V(x,.09,.302),.09,0x2f8285,k=32)
     rod(V(x,.09,.303),V(x,.09,.307),.064,RUBBER)
     if prone or side:
-        m=Athlete(V(.012+.254*q,.359 if n==1856 else .292 if prone else .396),tilt(1.521),Z if side else -Y)
+        m=Athlete(V(.012+.254*q,.359 if n==1856 else .292 if prone else .396),tilt(1.25 if side else 1.521),Z if side else -Y)
         for s in sides:
             d=tilt(-1.81 if n==1856 else -1.763)
             m.leg(s,m.H(s)+.858*d,m.H(s)+.435*d,-Y if prone else Z)
             if side and s==1:m.arm(s,m.hip+Y*.219,bend=Z)
             else:
-                e=V(.597,.05,.194*s if prone else 0)
+                e=V(.597 if prone else .66,.05,.194*s if prone else 0)
                 m.arm(s,e+X*.32,e)
     else:
         m=Athlete(V(-.461+.213*q,.312),tilt(-.411 if glute else -.737),Y+X)
@@ -228,7 +229,7 @@ def supine(q,n):
             d=tilt(1.551-q*(1.411 if n==377 else 1.626)) if n==377 or s==1 else X
             m.leg(s,m.H(s)+.865*d,m.H(s)+.436*d,unit(Y+d*.4))
         elif n==1452 and s>0:
-            k=m.H(s)+.44*tilt(.241-1.069*q)
+            k=m.H(s)+.44*tilt(.241-.74*q)
             m.leg(s,k+V(.351,-.215),k,Y)
         elif n==1869:
             if s==1:m.leg(s,V(.103,.524,-.107),V(.224,.369,.41),Y)
@@ -282,14 +283,17 @@ def upright(q,n,t):
     if n==2687:
         k=m.H(1)+V(-.116*q,-.423)
         a=k+.424*tilt(-pi+2.704*q)
-        m.leg(1,a,k,unit(a-k))
+        m.leg(1,a,k,unit(mix(X,unit(a-k),ease(q/.3))))
         m.arm(1,mix(m.S(1)-Y*.635,a,ease((q-.59)/.41)),bend=-X)
         m.arm(-1,m.S(-1)+X*.637,bend=-Y)
     return m
 def back(q,n):
     view(0,.539,2.46,.343,.265)
     if n==1348:
+        # the pelvis stays on the mat and the spine lifts the chest
         m=Athlete(V(0,.127),tilt(1.575-.404*q),-Y)
+        m.pelvis=tilt(1.575)
+        m.neck=m.hip+.2*m.pelvis+.338*m.u
         for s in sides:
             m.leg(s,m.H(s)-X*.856-Y*.047,m.H(s)-X*.439,-X)
             m.arm(s,m.neck+Z*.102*s+X*.137,bend=Z*s)
@@ -304,8 +308,8 @@ def back(q,n):
 def wheel(q):
     view(.079,.552,2.568,.453,.252)
     k=V(-.498,.062)
-    m=Athlete(k+.436*tilt(q*1.216),tilt(1.356+.296*q))
-    p=V(.356+.719*q,.113)
+    m=Athlete(k+.436*tilt(q*1.216),tilt(1.356+.296*q),-Y)
+    p=V(.40+.77*q,.113)
     rod(p-Z*.043,p+Z*.043,.112,RUBBER)
     rod(p-Z*.246,p+Z*.246,.018,STEEL)
     for s in sides:
@@ -419,7 +423,7 @@ def create(n,t):
         s=1 if t<.5 else -1
         r=wave(t*2)
         p=m.arms[s][1]
-        m.arm(s,mix(p,m.S(-s)-Y*.056,r)+Z*s*.16*sin(pi*r),bend=-X+Z*s*.65)
+        m.arm(s,mix(p,m.S(-s)-Y*.105+X*.035,r)+Z*s*.16*sin(pi*r),bend=-X*(1-r)-Y*r+Z*s*.65)
         m.support[s]=r<.01
         return m
     if n in (1650,1377,1861,1862,1875,2687):return upright(q,n,t)

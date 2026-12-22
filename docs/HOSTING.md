@@ -145,3 +145,7 @@ npx wrangler pages deploy dist --project-name <project> --branch main
 Old file names stay valid only as long as the host keeps them. Pages replaces the
 whole deployment, so a name from an older manifest can return 404: apps should
 refresh the manifest and retry before giving up on a cached path.
+
+To avoid that during a large update, copy the files of the previous deployment into
+`dist/light` and `dist/dark` before deploying (names never clash, the hash is part of
+them) and leave them out again a few weeks later.

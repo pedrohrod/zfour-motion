@@ -49,7 +49,7 @@ def split(t,step=False,bagged=False):
         foot+=V(.18*(1-cos(angle))+.067*sin(angle),.18*sin(angle)-.067*(1-cos(angle)))
         m.leg(s,foot,d=V(cos(angle),-sin(angle)))
         if bagged:
-            m.arm(s,m.S(s)+V(.135,.053,.094*s),bend=X-Y)
+            m.arm(s,m.neck+V(.04,.145,.28*s),bend=X-Y*.6)
         else:m.arm(s,m.neck+V(.298,-.081,.048*s),bend=-Y+Z*s*.2)
     if bagged:bag(m.neck+V(-.073,.108))
     return m

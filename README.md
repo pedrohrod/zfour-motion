@@ -1,6 +1,6 @@
 # Zfour Motion
 
-An offline exercise library and procedural 3D renderer. Clone the repository and open [index.html](index.html) locally to search the **105 included clips** by exercise, equipment or ID. No API key or build step is needed for playback.
+An offline exercise library and 3D renderer with a realistic athlete. Clone the repository and open [index.html](index.html) locally to search the **105 included clips** by exercise, equipment or ID. No API key or build step is needed for playback.
 
 [Watch the preview](preview.mp4) · [Exercise catalog](exercises.json) · [MoveKit crosswalk](data/crosswalk.json) · [Attribution](ATTRIBUTION.md)
 
@@ -39,10 +39,10 @@ async function loadExercise(catalogUrl, id, video) {
 
 ## Light and dark themes
 
-Set `ZM_THEME` to `studio` (default, the warm grey backdrop), `light` (white) or `dark` (RGB 18,19,22 with lighter clothing and equipment so the figure reads). `make themes` renders every catalog ID for `light` and `dark`; `make check-themes` validates them.
+Every clip exists in three looks traced from the same frames: `studio` (default, the warm grey backdrop), `light` (white) and `dark` (RGB 18,19,22). `render.py` writes all three; `--themes` limits them, and `make check-themes` validates light and dark.
 
 ```sh
-ZM_THEME=dark python render.py wger_184   # writes themes/dark/videos/wger_184.mp4
+python render.py --themes dark wger_184   # writes themes/dark/videos/wger_184.mp4
 python validate.py --dir themes/dark
 ```
 
@@ -73,9 +73,9 @@ make full
 make check-all
 ```
 
-`make full` uses the 105 tracked clips and renders the additional studies. Open `all.html` locally or use `all-exercises.json`. The portable archive is written to `dist/zfour-motion-complete.zip`. The command runs six CPU workers. The extended media and distribution files are ignored by Git. `make base` regenerates the 105 included clips. `make export` repackages existing base clips.
+`make full` uses the 105 tracked clips and renders the additional studies. Open `all.html` locally or use `all-exercises.json`. The portable archive is written to `dist/zfour-motion-complete.zip`. The extended media and distribution files are ignored by Git. `make base` regenerates the 105 included clips. `make export` repackages existing base clips.
 
-To work on a single exercise after building `studio.so`:
+To work on a single exercise after building `tracer.so`:
 
 ```sh
 python render.py wger_184
@@ -90,10 +90,18 @@ python validate.py --all mk_298
 2. Add its stable ID to `moves` and the English metadata to `catalog.py`. For the 79 additional IDs, see `requested.tsv` and `extra.py`. Keep `data/movekit.json` in its original order because `plan.py` references that frozen snapshot by row.
 3. Render the clip, inspect start, middle and end poses, and run the validator. Run `make export` to refresh the gallery.
 
-Each clip gets its own fixed camera: before rendering, `render.py` measures the projected body, equipment and floor mat over every frame and picks one centre and size so the longest side fills 88% of the frame (yaw and tilt stay as written in the movement). Each mp4 must stay under 450 KB; `render.py` raises the CRF for a clip until it fits (none needed so far).
+Review the pose with `python check.py out.png 0,.25,.5,.75 my_exercise`, which draws one row per exercise.
 
-The renderer checks the pose at phase 0 against phase 1 before encoding and omits the repeated end frame. The validator decodes each file and checks frame count, format, edge clearance, motion and loop continuity.
+## How the renderer works
+
+- `movements.py`, `extra.py` and `legs.py` describe a pose per phase: hip, torso direction and targets for hands and feet. `equipment.py` draws bars, benches and machines.
+- `human.py` puts a skinned, photographed athlete on that pose. It solves the whole loop at once: elbows and knees never flip side, forearm and shoulder twist stay continuous, the body and feet are lifted out of the floor, empty hands flatten near the ground and hands close on any handle that runs through the palm.
+- `tracer.cpp` is a small CPU ray tracer with no dependencies: a soft key light, a rim light, a dome, soft shadows and light diffusion in the skin. No GPU, Blender or paid service is needed.
+- Each clip has one fixed camera. The projected body, equipment and floor mat are measured over every frame and the longest side fills 88% of the image.
+- A movement that returns the way it came renders half of its frames and reuses them for the way back. Each mp4 must stay under 450 KB; the CRF is raised for a clip until it fits.
+
+`make test` checks every loop for snapping joints, floor contact, reach and framing. The validator decodes each file and checks frame count, format, edge clearance, motion and loop continuity.
 
 ## Credits
 
-Exercise metadata adapted from [MoveKit](https://movekit.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [ATTRIBUTION.md](ATTRIBUTION.md) for changes and attribution. The repository uses locally generated media. The code and the media rendered by this project (`videos/`, `posters/`, `themes/`, `preview.mp4`) are released under the [MIT License](LICENSE). The exercise metadata adapted from MoveKit in `data/` stays under CC BY 4.0, with the attribution in [ATTRIBUTION.md](ATTRIBUTION.md).
+The athlete is `Sports_Male_04` from the [Microsoft Rocketbox avatar library](https://github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, under the [MIT License](assets/athlete/LICENSE.md). Exercise metadata adapted from [MoveKit](https://movekit.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [ATTRIBUTION.md](ATTRIBUTION.md) for changes and attribution. The code and the media rendered by this project (`videos/`, `posters/`, `themes/`, `preview.mp4`) are released under the [MIT License](LICENSE). The exercise metadata adapted from MoveKit in `data/` stays under CC BY 4.0, with the attribution in [ATTRIBUTION.md](ATTRIBUTION.md).

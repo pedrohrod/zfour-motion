@@ -27,7 +27,7 @@ def back_bar(m,wide=.404):
 def rack_bar(m):
     p=m.neck+m.f*.125-m.u*.012
     bar(p,.134)
-    for s in sides:m.arm(s,p+Z*.2*s+m.u*.01,bend=m.f+m.u*.1)
+    for s in sides:m.arm(s,p+Z*.2*s+m.u*.01,bend=m.f*.9-m.u)
     return p
 def goblet_db(m):
     p=m.neck+m.f*.17-m.u*.13
@@ -164,7 +164,7 @@ def single_dl(t,kettle_=False):
     m.gaze=tilt(.3+.6*q)
     # opposite arm hangs straight down in front of the standing shin
     S=m.S(1)
-    p=V(S[0]+.02,S[1]-.62,.09)
+    p=V(S[0]+.02+.19*(1-q),S[1]-.62+.05*(1-q),.09)
     if kettle_:p=p+Y*.0
     m.arm(1,p,bend=-X)
     m.arm(-1,m.S(-1)+V(.03,-.63,-.03),bend=-X)

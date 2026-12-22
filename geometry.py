@@ -1,20 +1,13 @@
 from math import sin,cos,pi,sqrt
-import ctypes as c
 import numpy as np
-from pathlib import Path
-lib=c.CDLL(str(Path(__file__).resolve().with_name('studio.so')))
-lib.start.argtypes=[c.c_double]*5
-lib.shadow.argtypes=[c.c_double]*4
-lib.pad.argtypes=[c.c_double]*2
-lib.backdrop.argtypes=[c.c_int]*3
-lib.decorations.argtypes=[c.c_int]
-lib.measure.argtypes=[c.c_int]
-SIZE=lib.out_size()  # output pixels per side, set by studio.cpp
-import os
-THEME=os.environ.get('ZM_THEME','studio')
-BACKDROPS={'studio':(249,248,245),'light':(255,255,255),'dark':(18,19,22)}
-if THEME not in BACKDROPS:raise SystemExit('ZM_THEME must be studio, light or dark')
-lib.backdrop(*BACKDROPS[THEME])
+SIZE=720  # output pixels per side
+class Recorder:
+    """Movements and equipment call this; human.py turns the recorded parts into meshes for the ray tracer."""
+    def __init__(self):self.parts=[];self.mat=(0,0)
+    def pad(self,x,length):self.mat=(x,length)
+    def shadow(self,*_):pass  # shadows are traced
+    def loft(self,data,rows,color,k):self.parts.append((np.array(data[:9+4*rows],float),rows,color,k))
+lib=Recorder()
 def V(x=0,y=0,z=0):return np.array((x,y,z),float)
 X,Y,Z=V(1),V(0,1),V(0,0,1)
 def unit(p):return p/max(1e-9,np.linalg.norm(p))
@@ -24,7 +17,7 @@ def loft(a,b,hint,color,rows,k=20):
     if np.linalg.norm(b-a)<.00001:return
     if abs(unit(b-a)@unit(hint))>.999:hint=axis(b-a)
     data=(*a,*b,*hint,*[v for row in rows for v in row])
-    lib.loft((c.c_double*len(data))(*data),len(rows),color,k)
+    lib.loft(data,len(rows),color,k)
 def rod(a,b,r,color,w=None,hint=None,k=16):
     w=w or r
     loft(a,b,axis(b-a) if hint is None else hint,color,
@@ -41,37 +34,8 @@ def ik(a,b,bend,l=.44,r=.43):
     n=vec/d
     u=(d*d+l*l-r*r)/(2*d)
     return a+n*u+unit(bend-n*(bend@n))*sqrt(max(0,l*l-u*u))
-FRAME=None  # (u centre, v centre, size) in camera-plane metres; overrides view() when set
-FILL=.88    # share of the frame taken by the longest side of the clip's bounding box
 def view(cx,cy,size,yaw=.36,tilt=.185):
+    """Start a new drawing and set the camera angle. The centre and size are fitted to the clip later (human.Shot)."""
     global _camera
     _camera=yaw,tilt
-    if FRAME:
-        uc,vc,size=FRAME
-        # World point on the floor plane (z=0) whose projection is the box centre.
-        cx=uc/cos(yaw)
-        cy=(vc+cx*sin(tilt)*sin(yaw))/cos(tilt)
-    lib.start(cx,cy,size,yaw,tilt)
-def decorations(on):lib.decorations(int(on))
-def measure(draw,phases):
-    """Projected bounding box (u0,u1,v0,v1, metres) of every part drawn at the given phases.
-
-    draw(t) builds the pose and calls its draw(). Floor shadows are ignored; the floor mat counts.
-    """
-    global FRAME
-    FRAME=None
-    box=(c.c_double*4)()
-    lib.measure(1)
-    try:
-        for t in phases:draw(t)
-        lib.bounds(box)
-    finally:lib.measure(0)
-    return tuple(box)
-def fit(box,fill=FILL):
-    """Fixed camera (u centre, v centre, size) putting the longest side of box at fill of the frame."""
-    u0,u1,v0,v1=box
-    return (u0+u1)/2,(v0+v1)/2,max(u1-u0,v1-v0)/fill
-def pixels():
-    im=np.empty((SIZE,SIZE,3),np.uint8)
-    lib.finish(c.c_void_p(im.ctypes.data))
-    return im[:,::-1].copy()
+    lib.parts,lib.mat=[],(0,0)
