@@ -23,6 +23,10 @@ def inspect(spec,root=Path(".")):
         '-threads','1','-vf','scale=180:180','-pix_fmt','gray','-f','rawvideo','-'])
     frames=np.frombuffer(raw,dtype='uint8').reshape(-1,180,180).astype(float)
     assert len(frames)==int(v['nb_frames'])
+    with Image.open(root/spec['poster']) as image:
+        still=np.asarray(image.convert('L').resize((180,180),Image.BOX),float)
+    apart=np.abs(frames-still).mean(axis=(1,2))
+    assert apart[0]<=apart.min()+.35, ('poster is not the first frame',int(apart.argmin()))
     border=min(frames[:,:2].min(),frames[:,-2:].min(),frames[:,:,:2].min(),frames[:,:,-2:].min())
     edge_max=max(frames[:,:2].max(),frames[:,-2:].max(),frames[:,:,:2].max(),frames[:,:,-2:].max())
     changes=np.abs(frames-np.roll(frames,1,axis=0)).mean(axis=(1,2))
