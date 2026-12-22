@@ -1,24 +1,23 @@
 PYTHON ?= python3
 CXX ?= g++
-.PHONY: base full check check-all export themes check-themes dist dist-check
-studio.so: studio.cpp
+.PHONY: base full check check-all export test check-themes dist dist-check
+tracer.so: tracer.cpp
 	$(CXX) -std=c++17 -O3 -ffast-math -shared -fPIC $< -o $@
-base: studio.so
+base: tracer.so
 	$(PYTHON) render.py
 	$(PYTHON) export.py
-full: studio.so
+full: tracer.so
 	$(PYTHON) expanded.py
 	$(PYTHON) export.py --all
-check: studio.so
+check: tracer.so
 	$(PYTHON) validate.py
-check-all: studio.so
+check-all: tracer.so
 	$(PYTHON) validate.py --all
-export: studio.so
+export: tracer.so
 	$(PYTHON) export.py
-themes: studio.so
-	ZM_THEME=light $(PYTHON) render.py
-	ZM_THEME=dark $(PYTHON) render.py
-check-themes: studio.so
+test: tracer.so
+	$(PYTHON) -m unittest discover -s tests -t . -v
+check-themes: tracer.so
 	$(PYTHON) validate.py --dir themes/light
 	$(PYTHON) validate.py --dir themes/dark
 dist:
