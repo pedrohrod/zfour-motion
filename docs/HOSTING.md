@@ -1,6 +1,6 @@
 # Hosting the clips on a CDN
 
-The clips are small (largest file about 375 KB), never change once rendered and
+The clips are small (largest file about 420 KB), never change once rendered and
 are safe to cache forever. `make dist` gives every file a content-hashed name, so
 a CDN can serve them with `immutable` caching, free egress, and an app downloads
 each clip once.
@@ -26,13 +26,13 @@ clip gets a new name; an unchanged clip keeps its name. Use `--themes studio` to
 package the root `videos/` and `posters/` instead.
 
 Real numbers for the committed library (`make dist`): 105 exercises,
-210 files per theme (19.6 MiB light, 14.7 MiB dark), 423 files in total
-including `manifest.json`, `_headers` and `index.html`, largest file 374,874 bytes.
+210 files per theme (20.7 MiB light, 19.2 MiB dark), 423 files in total
+including `manifest.json`, `_headers` and `index.html`, largest file 422,315 bytes.
 
 ## 2. Cloudflare Pages (recommended)
 
 Pages limits on the free plan: 25 MiB per file and 20,000 files per deployment.
-This project uses 423 files and its largest file is about 0.36 MiB, far below both.
+This project uses 423 files and its largest file is about 0.40 MiB, far below both.
 
 ```sh
 make dist
